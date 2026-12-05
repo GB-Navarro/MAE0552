@@ -1,0 +1,201 @@
+\section[Compressão]{O problema da compressão}
+
+\begin{frame}{Compressão sem perdas: um exemplo}
+    \begin{columns}[T]
+        \column{0.52\textwidth}
+        \small
+        \hspace*{6pt}\begin{tabular}{@{}clll@{}}
+            \toprule
+            Símbolo & $p_i$ & Código fixo & Código variável\\
+            \midrule
+            A & 1/2 & \texttt{00} & \texttt{0}\\
+            B & 1/4 & \texttt{01} & \texttt{10}\\
+            C & 1/8 & \texttt{10} & \texttt{110}\\
+            D & 1/8 & \texttt{11} & \texttt{111}\\
+            \bottomrule
+        \end{tabular}
+        \column{0.44\textwidth}
+        $p_i$: probabilidade do símbolo.\\[3pt]
+        Mensagem \texttt{AAAABBCD} (8 símbolos).
+    \end{columns}
+    \vspace{0.45cm}
+    \small
+    \textbf{Código fixo:} $4\times2\,(\texttt{A})+2\times2\,(\texttt{B})+1\times2\,(\texttt{C})+1\times2\,(\texttt{D})=8+4+2+2=16$ bits.\\[3pt]
+    \textbf{Código variável:} $4\times1\,(\texttt{A})+2\times2\,(\texttt{B})+1\times3\,(\texttt{C})+1\times3\,(\texttt{D})=4+4+3+3=14$ bits.\\[3pt]
+    Média: $14/8=1{,}75$ bit por símbolo, contra $2$ do código fixo.
+    \vspace{0.55cm}
+
+    \textbf{\color{primaryColor}Dá para fazer melhor? Vamos formular o problema.}
+\end{frame}
+
+\begin{frame}{Comprimento médio de uma mensagem}
+    \footnotesize
+    \setlength{\abovedisplayskip}{3pt}\setlength{\belowdisplayskip}{3pt}
+    Codificamos uma mensagem de $N$ símbolos sorteados de forma independente, cada $x_i$ com probabilidade $p_i$ e código de $\ell_i$ bits. Seja $N_i$ o número de vezes que $x_i$ aparece na mensagem.
+
+    \medskip
+    \textbf{1. Comprimento médio da mensagem} (bits por símbolo): total de bits dividido por $N$,
+    \[
+        L_N=\sum_i \frac{N_i}{N}\,\ell_i .
+    \]
+    Cada mensagem sorteada dá um valor diferente de $L_N$.
+
+    \medskip
+    \textbf{2. Comprimento médio esperado.} Como $\E[N_i]=Np_i$,
+    \[
+        L=\E[L_N]=\sum_i p_i\,\ell_i ,
+    \]
+    um número fixo, o mesmo para qualquer $N$.
+
+    \medskip
+    \textbf{3. Para $N$ grande}, $N_i/N\to p_i$ pela Lei Forte dos Grandes Números (LFGN); logo $L_N\to L$ quase certamente.
+
+    \medskip
+    O problema: escolher $\ell_i$ para minimizar $L$, de modo que a mensagem seja decodificável.
+\end{frame}
+
+\begin{frame}{Códigos livres de prefixo e a árvore binária}
+    \begin{columns}[T]
+        \column{0.45\textwidth}
+        \centering
+        \begin{tikzpicture}[level distance=0.95cm,
+            level 1/.style={sibling distance=2.4cm},
+            level 2/.style={sibling distance=1.4cm},
+            every node/.style={font=\small}]
+            \node[circle,draw,fill=primaryColor!15,inner sep=2pt] {}
+              child {node[draw,rectangle,fill=Azul3!50,align=center] {A\\[-1pt]{\footnotesize 1/2}} edge from parent node[left] {0}}
+              child {node[circle,draw,fill=primaryColor!15,inner sep=2pt] {}
+                child {node[draw,rectangle,fill=Azul3!50,align=center] {B\\[-1pt]{\footnotesize 1/4}} edge from parent node[left] {0}}
+                child {node[circle,draw,fill=primaryColor!15,inner sep=2pt] {}
+                  child {node[draw,rectangle,fill=Azul3!50,align=center] {C\\[-1pt]{\footnotesize 1/8}} edge from parent node[left] {0}}
+                  child {node[draw,rectangle,fill=Azul3!50,align=center] {D\\[-1pt]{\footnotesize 1/8}} edge from parent node[right] {1}}
+                  edge from parent node[right] {1}}
+                edge from parent node[right] {1}};
+        \end{tikzpicture}
+        \column{0.52\textwidth}
+        \small
+        \begin{itemize}
+            \item \textbf{Livre de prefixo}: nenhuma palavra é o começo de outra. Na árvore, as palavras ficam só nas folhas.
+            \item \textbf{Cada bit divide a árvore ao meio.} Uma palavra de $\ell$ bits ocupa a fração $2^{-\ell}$ dela, indicada em cada folha.
+        \end{itemize}
+    \end{columns}
+\end{frame}
+
+\begin{frame}{Por que livre de prefixo? Um exemplo}
+    \small
+    Concatenamos as palavras sem separador e precisamos decodificar de forma única.
+    \vspace{0.2cm}
+    \begin{center}
+    \begin{tabular}{@{}cll@{}}
+        \toprule
+        Símbolo & Código 1 (com prefixo) & Código 2 (livre de prefixo)\\
+        \midrule
+        A & \texttt{0} & \texttt{0}\\
+        B & \texttt{01} & \texttt{10}\\
+        C & \texttt{1} & \texttt{11}\\
+        \bottomrule
+    \end{tabular}
+    \end{center}
+    \begin{itemize}
+        \item \textbf{Código 1:} \texttt{0} é prefixo de \texttt{01}. A sequência \texttt{01} pode ser \texttt{B} ou \texttt{AC}: a decodificação é ambígua.
+        \item \textbf{Código 2:} nenhuma palavra é prefixo de outra. Lendo \texttt{0\,10\,11} da esquerda para a direita, em cada ponto só uma palavra casa: \texttt{A\,B\,C}. Decodifica-se sem ambiguidade e sem olhar adiante.
+    \end{itemize}
+\end{frame}
+
+\begin{frame}{Desigualdade de Kraft}
+    \begin{tcolorbox}[enhanced,colback=white,colframe=white,boxrule=0pt,sharp corners,
+        borderline west={3pt}{0pt}{secondaryColor},left=12pt,top=8pt,bottom=8pt]
+        \textbf{\color{primaryColor}Teorema (Kraft).} Existe um código binário livre de prefixo com comprimentos \textbf{inteiros} $\ell_1,\dots,\ell_m$ (em bits) se, e somente se,
+        \[
+            \sum_{i=1}^m 2^{-\ell_i}\le 1 .
+        \]
+    \end{tcolorbox}
+    \vspace{0.2cm}
+    \small
+    \begin{itemize}
+        \item Cada palavra de comprimento $\ell_i$ ocupa a fração $2^{-\ell_i}$ da árvore. Folhas distintas não se sobrepõem, então as frações ocupadas somam no máximo 1.
+        \item Comprimentos $1,2,3,3$: $\tfrac12+\tfrac14+\tfrac18+\tfrac18=1\le1$, existe código (o do exemplo).
+        \item Comprimentos $1,1,2$: $\tfrac12+\tfrac12+\tfrac14>1$, não existe código livre de prefixo.
+    \end{itemize}
+\end{frame}
+
+\begin{frame}{O problema de otimização}
+    Em um código real, cada $\ell_i$ é um número \textbf{inteiro} de bits. Para obter uma fórmula, \textbf{relaxamos} isso: $\ell_i$ pode ser qualquer real $\ge0$. Só para símbolos com $p_i>0$ (os de $p_i=0$ não precisam de código):
+    \[
+        \min_{\ell_i\ge 0}\ \sum_i p_i\,\ell_i
+        \qquad\text{sujeito a}\qquad
+        \sum_i 2^{-\ell_i}\le 1 .
+    \]
+    \begin{itemize}\setlength{\itemsep}{9pt}
+        \item \textbf{Problema convexo:} a função a minimizar é linear em $\ell$ e a restrição é convexa ($2^{-\ell}$ é convexa). Logo o ponto crítico de Lagrange (próximo slide) é o mínimo global.
+        \item \textbf{No ótimo, $\sum_i 2^{-\ell_i}=1$.} Se fosse $<1$, sobraria folga na árvore: poderíamos encurtar algum $\ell_i$ e reduzir o custo. Então a árvore inteira é usada.
+    \end{itemize}
+\end{frame}
+
+\begin{frame}{Solução por multiplicadores de Lagrange (1)}
+    \small
+    Queremos minimizar $\sum_i p_i\ell_i$ com $\sum_i 2^{-\ell_i}=1$ (vimos que a restrição vale com igualdade no ótimo).
+
+    \medskip
+    \textbf{1. Lagrangiana.} O multiplicador $\lambda$ junta a restrição ao custo:
+    \[
+        \mathcal L=\sum_i p_i\ell_i+\lambda\Bigl(\sum_i 2^{-\ell_i}-1\Bigr).
+    \]
+    \textbf{2. Derivar em $\ell_i$ e igualar a zero.} Como $\frac{d}{d\ell}2^{-\ell}=-\ln 2\cdot 2^{-\ell}$,
+    \[
+        p_i-\lambda\ln 2\;2^{-\ell_i}=0
+        \quad\Longrightarrow\quad
+        2^{-\ell_i}=\frac{p_i}{\lambda\ln 2}.
+    \]
+    Ou seja, a fração da árvore ocupada pela palavra de $x_i$ é proporcional a $p_i$. Falta achar $\lambda$ (próximo slide).
+\end{frame}
+
+\begin{frame}{Solução por multiplicadores de Lagrange (2)}
+    \small
+    Do passo anterior, para todo $i$:
+    \[
+        2^{-\ell_i}=\frac{p_i}{\lambda\ln 2}.
+    \]
+    \textbf{3. Achar $\lambda$.} Somamos essa igualdade em $i$. À esquerda, a restrição dá $\sum_i 2^{-\ell_i}=1$; à direita, $\sum_i p_i=1$:
+    \[
+        1=\frac{1}{\lambda\ln 2}
+        \quad\Longrightarrow\quad
+        \lambda\ln 2=1 .
+    \]
+    \textbf{4. Resultado.} Com $\lambda\ln 2=1$, temos $2^{-\ell_i}=p_i$, ou seja,
+    \[
+        \boxed{\ \ell_i^*=-\lgg p_i\ } .
+    \]
+    \begin{itemize}
+        \item Símbolos prováveis recebem códigos curtos: $p_i=\tfrac12$ dá 1 bit; $p_i=\tfrac18$ dá 3 bits (slide 4).
+        \item $\log_2$: base 2 (bits). $-\lgg p_i$ é a \emph{informação} de $x_i$.
+    \end{itemize}
+\end{frame}
+
+\begin{frame}{Entropia de Shannon}
+    \small
+    Seja $X$ uma \textbf{fonte}, isto é, algo que gera os símbolos a codificar: a cada uso, sorteia um símbolo $x_i$ do alfabeto, com probabilidade $p_i=\mathbb P(X=x_i)$ (como A, B, C, D no slide 4). A \textbf{entropia} de $X$ é
+    \[
+        H(X)\;:=\;-\sum_i p_i\lgg p_i\;=\;\sum_i p_i\,\bigl(-\lgg p_i\bigr).
+    \]
+    \begin{itemize}\setlength{\itemsep}{5pt}
+        \item $-\lgg p_i$ é a \emph{informação} (a ``surpresa'') de observar $x_i$: quanto mais raro o símbolo, mais bits de informação.
+        \item $H(X)$ é a informação \textbf{média} por símbolo, em bits.
+    \end{itemize}
+\end{frame}
+
+\begin{frame}{Entropia e o comprimento ótimo}
+    \small
+    Vimos que o comprimento médio do código ótimo do problema relaxado é
+    \[
+        L^*=\sum_i p_i\,\ell_i^*=\sum_i p_i\,(-\lgg p_i).
+    \]
+    Ou seja, $L^*=H(X)$: \textbf{a entropia é o menor comprimento médio possível}, e nenhum código faz melhor do que $H(X)$ bits por símbolo.
+    \begin{itemize}\setlength{\itemsep}{9pt}\setlength{\abovedisplayskip}{3pt}\setlength{\belowdisplayskip}{3pt}
+        \item No exemplo do slide 4, $H=\tfrac12\cdot1+\tfrac14\cdot2+\tfrac18\cdot3+\tfrac18\cdot3=1{,}75=L$: o código variável já é ótimo.
+        \item Em geral, $-\lgg p_i$ não é inteiro. Tomando $\ell_i=\lceil-\lgg p_i\rceil$, a desigualdade de Kraft vale, e o melhor código real satisfaz
+        \[
+            H(X)\le L_{\text{ótimo}}<H(X)+1 .
+        \]
+    \end{itemize}
+\end{frame}

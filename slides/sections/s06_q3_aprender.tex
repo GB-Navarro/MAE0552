@@ -1,0 +1,134 @@
+\section[Q3]{Q3: o custo de aprender}
+
+\begin{frame}{Aprender a distribuição enquanto se comprime}
+    \small
+    A fonte é uma moeda viesada, com probabilidade $p$ de dar 1, \textbf{desconhecida}. Comparamos dois compressores:
+    \begin{itemize}\setlength{\itemsep}{7pt}
+        \item \textbf{Oráculo:} conhece $p$ e usa o código ideal.
+        \item \textbf{Adaptativo:} começa sem saber $p$ e atualiza a estimativa a cada símbolo, com um estimador simples (o de Krichevsky--Trofimov, que é quase a frequência observada). Usa um codificador aritmético, que chega perto do limite teórico.
+    \end{itemize}
+    O \textbf{custo de aprender} é a diferença, em bits, entre os dois.
+
+    \medskip
+    Do lado da aposta, o apostador adaptativo também não conhece $p$ e aposta com a estimativa atual. O custo dele é o capital perdido em relação a quem conhece $p$.
+\end{frame}
+
+\begin{frame}{O codificador aritmético adaptativo}
+    \small
+    \begin{itemize}\setlength{\itemsep}{9pt}
+        \item A mensagem inteira vira um intervalo em $[0,1)$. A cada símbolo, o intervalo é dividido em partes proporcionais às probabilidades previstas, e ficamos com a parte do símbolo que ocorreu.
+        \item \textbf{Adaptativo:} a previsão usa só o passado. Pelo estimador KT, $P(1)=(k+\tfrac12)/(t+1)$, com $k$ uns em $t$ símbolos já vistos. Começa em $\tfrac12$ e acompanha a frequência observada.
+        \item O código é um número binário dentro do intervalo final, com cerca de $-\lgg(\text{largura})$ bits: o comprimento ideal, mais no máximo 2.
+        \item O decodificador refaz as mesmas previsões e divisões e recupera a sequência exata.
+    \end{itemize}
+\end{frame}
+
+\begin{frame}{O codificador aritmético: um exemplo}
+    \small
+    Sequência $1,1,0$. A cada símbolo, a previsão do KT divide o intervalo atual e ficamos com a parte do símbolo que ocorreu.
+    \vspace{0.2cm}
+    \begin{center}
+    \renewcommand{\arraystretch}{1.3}
+    \begin{tabular}{@{}ccc@{}}
+        \toprule
+        Símbolo & Previsão & Intervalo\\
+        \midrule
+        -- & -- & $[0;\ 1)$\\
+        1 & $P(1)=\tfrac12$ & $[0{,}5;\ 1)$\\
+        1 & $P(1)=\tfrac34$ & $[0{,}625;\ 1)$\\
+        0 & $P(0)=\tfrac16$ & $[0{,}625;\ 0{,}6875)$\\
+        \bottomrule
+    \end{tabular}
+    \end{center}
+    \vspace{0.1cm}
+    A largura final é $\tfrac12\cdot\tfrac34\cdot\tfrac16=\tfrac1{16}$, ou seja, $4$ bits. O nosso codificador gera \texttt{10101}: os $4$ bits ideais mais $1$ de terminação.
+\end{frame}
+
+\begin{frame}{Como foi gerado: o custo de aprender}
+    \small
+    \begin{itemize}\setlength{\itemsep}{9pt}
+        \item Para cada $p$ e cada tamanho $n$ de sequência, sorteamos sequências da moeda viesada e medimos quantos bits a mais o código adaptativo gasta em relação ao oráculo.
+        \item Dados simulados: $p=0{,}5$; $0{,}7$ e $0{,}9$, e $n$ de $10$ a $100\,000$ símbolos, com $2\,000$ sequências por ponto ($500$ para $n=100\,000$).
+        \item O gráfico mostra a média desse excesso (vertical) contra $n$ (horizontal, em escala logarítmica). A faixa cinza é a previsão teórica, $\tfrac12\log_2 n$ com um pequeno ajuste constante.
+    \end{itemize}
+\end{frame}
+
+\begin{frame}{Resultado: aprender custa meio log de $n$ bits}
+    \begin{columns}[c]
+        \column{0.55\textwidth}
+        \includegraphics[width=\textwidth]{fig2_esq.png}
+        \column{0.42\textwidth}
+        \small
+        \begin{itemize}\setlength{\itemsep}{6pt}
+            \item O custo de aprender cresce devagar: cerca de $\tfrac12\log_2 n$ bits para $n$ símbolos. Multiplicar $n$ por $10$ soma só uns $1{,}7$ bit.
+            \item Esse custo não depende de $p$: as curvas de $p=0{,}5$, $0{,}7$ e $0{,}9$ coincidem.
+            \end{itemize}
+    \end{columns}
+\end{frame}
+
+\begin{frame}{Como foi gerado: comparação com compressores reais}
+    \small
+    \begin{itemize}\setlength{\itemsep}{9pt}
+        \item Comprimimos de verdade as sequências, com o nosso codificador aritmético adaptativo e com três compressores de uso geral: zlib, bz2 e lzma. Para os compressores gerais, cada símbolo é gravado como um byte.
+        \item Dados simulados: moeda com $p=0{,}7$ e $n$ de $10$ a $100\,000$ símbolos; $50$ sequências para $n$ até $1\,000$, $20$ para $10\,000$ e $3$ para $100\,000$.
+        \item O gráfico mostra, para cada método, quantos bits por símbolo ele gasta a mais que o código oráculo. Quanto mais baixa a curva, melhor.
+    \end{itemize}
+\end{frame}
+
+\begin{frame}{Resultado: compressores gerais ficam muito acima}
+    \begin{columns}[c]
+        \column{0.55\textwidth}
+        \includegraphics[width=\textwidth]{fig2_dir.png}
+        \column{0.42\textwidth}
+        \small
+        \begin{itemize}\setlength{\itemsep}{6pt}
+            \item Com um byte por símbolo, os compressores gerais não sabem que a fonte é uma moeda e gastam bem mais bits.
+            \item Com os bits compactados, o zlib chega a $2\%$ acima do ideal ($n=100\,000$), mas o adaptativo segue melhor.
+            \item Com $n=1\,000$ e $p=0{,}7$: ideal $883$ bits, adaptativo $889$, zlib $1\,532$.
+            \end{itemize}
+    \end{columns}
+\end{frame}
+
+\begin{frame}{Como foi gerado: capital perdido e excesso de código}
+    \small
+    \begin{itemize}\setlength{\itemsep}{9pt}
+        \item Em cada simulação, um apostador adaptativo estima $p$ a cada símbolo e aposta com essa estimativa, contra odds justas ($m=0{,}5$). Medimos duas coisas na mesma sequência: o excesso de bits do código adaptativo e o capital que ele perdeu frente a quem conhece $p$.
+        \item Dados simulados: $p=0{,}5$; $0{,}7$ e $0{,}9$, com $n=100$ e $n=1\,000$ símbolos, e $25$ sequências para cada combinação.
+        \item Cada ponto do gráfico é uma sequência: o excesso de código no eixo horizontal e a perda de capital (em bits) no vertical. Se a identidade vale, os pontos ficam sobre a diagonal.
+    \end{itemize}
+\end{frame}
+
+\begin{frame}{Resultado: o capital perdido é o código a mais}
+    \begin{columns}[c]
+        \column{0.55\textwidth}
+        \includegraphics[width=0.85\textwidth]{fig2b_esq.png}
+        \column{0.42\textwidth}
+        \small
+        \begin{itemize}\setlength{\itemsep}{6pt}
+            \item Cada ponto é uma simulação. O capital perdido por quem aprende $p$ é igual ao excesso de bits do código adaptativo: os pontos caem sobre a diagonal.
+            \item É a identidade do dicionário, agora com $p$ desconhecido.
+            \end{itemize}
+    \end{columns}
+\end{frame}
+
+\begin{frame}{Como foi gerado: o risco de apostar demais}
+    \small
+    \begin{itemize}\setlength{\itemsep}{9pt}
+        \item Para cada número de observações $n$, calculamos a probabilidade de a estimativa de $p$ levar a uma aposta maior que o dobro do Kelly. A conta é exata, sem simulação.
+        \item Cenários: preço $m=0{,}5$ e probabilidades verdadeiras $p=0{,}55$; $0{,}6$ e $0{,}7$, com $n$ de $10$ a $100\,000$ observações.
+        \item O gráfico mostra essa chance (vertical, em escala logarítmica, em \%) contra $n$ (horizontal). Quanto mais perto $p$ está de $m$, mais dados são necessários para a chance cair.
+    \end{itemize}
+\end{frame}
+
+\begin{frame}{Resultado: poucos dados levam a apostar demais}
+    \begin{columns}[c]
+        \column{0.55\textwidth}
+        \includegraphics[width=0.85\textwidth]{fig2b_dir.png}
+        \column{0.42\textwidth}
+        \small
+        \begin{itemize}\setlength{\itemsep}{6pt}
+            \item Com poucos dados, a estimativa de $p$ pode ser tão errada que o apostador aposta mais que o dobro do Kelly e perde capital (Q2).
+            \item Contra um preço de $0{,}5$ e com $p=0{,}55$: $27\%$ das vezes com $10$ observações, $0{,}06\%$ com $1\,000$.
+            \end{itemize}
+    \end{columns}
+\end{frame}

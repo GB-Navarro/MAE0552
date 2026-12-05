@@ -1,0 +1,36 @@
+\section[Motivação]{Motivação e perguntas}
+
+\begin{frame}{Dois problemas que parecem distintos}
+    \begin{columns}[T,onlytextwidth]
+        \column{0.48\textwidth}
+        \textbf{Comprimir}\\[2pt]
+        Dada a distribuição $p$ de uma fonte, que código minimiza o comprimento médio das mensagens?
+        \column{0.48\textwidth}
+        \textbf{Apostar}\\[2pt]
+        Dada a probabilidade $p$ de um evento, que fração do capital maximiza o crescimento no longo prazo?
+    \end{columns}
+    \vspace{0.5cm}
+    \begin{itemize}
+        \item Nos dois casos, o critério é maximizar uma esperança de \textbf{logaritmo}.
+        \item Veremos que as soluções coincidem (usar $p$) e que \textbf{errar a distribuição} (usar um modelo $a$ no lugar de $p$) \textbf{custa o mesmo} nos dois mundos.
+        \item Cenário concreto: \textbf{mercados preditivos}, onde o preço de um contrato é uma previsão.
+    \end{itemize}
+\end{frame}
+
+\begin{frame}{Questão central e quatro perguntas}
+    \textbf{Em que sentido comprimir e apostar com Kelly são o mesmo problema, e o que a tradução entre os dois mundos permite entender?}
+    \vspace{0.3cm}
+    \begin{center}
+    \small
+    \begin{tabular}{@{}cp{0.85\textwidth}@{}}
+        \toprule
+        & Pergunta\\
+        \midrule
+        Q1 & Qual é o dicionário exato entre bits e crescimento do capital?\\
+        Q2 & Errar o modelo e errar o tamanho da aposta são a mesma falha?\\
+        Q3 & Quanto custa aprender a distribuição enquanto se comprime ou se aposta?\\
+        Q4 & Quanto desse dicionário aparece em um mercado real?\\
+        \bottomrule
+    \end{tabular}
+    \end{center}
+\end{frame}

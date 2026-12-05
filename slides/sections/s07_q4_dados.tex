@@ -1,0 +1,146 @@
+\section[Q4]{Q4: o dicionário em dados reais}
+
+\begin{frame}{Os dados: mercados da Polymarket}
+    \small
+    \begin{itemize}\setlength{\itemsep}{3pt}
+        \item \textbf{3\,236} mercados YES/NO já resolvidos, fechados entre março de 2023 e outubro de 2026, com pelo menos US\$~50\,mil negociados.
+        \item Usamos o preço do YES \textbf{24 horas antes do fechamento}: é o modelo do mercado $m$. O resultado (YES ou NO) diz o que de fato aconteceu.
+        \item Quase tudo é óbvio: $86\%$ dos preços estão abaixo de $0{,}10$ ou acima de $0{,}90$, e só $17{,}7\%$ dos mercados terminam em YES. Muitos fecham com o resultado já conhecido: $2/3$ já estavam abaixo de $0{,}01$ ou acima de $0{,}99$ 24 horas antes.
+        \item Um \emph{evento} pode ter vários mercados (por exemplo, um por candidato); são dependentes entre si, e as medidas de incerteza levam isso em conta.
+    \end{itemize}
+        \vspace{0.1cm}
+    Os dados vêm de uma base de terceiros (estudo de calibração do PredictionMarketMath), conferida contra as APIs da Polymarket: nos $328$ mercados em comum, preço e resultado coincidem em $100\%$. A análise é retrospectiva.
+\end{frame}
+
+\begin{frame}{Como medimos}
+    \small
+    \begin{itemize}\setlength{\itemsep}{4pt}
+        \item \textbf{Separação no tempo.} Ajustamos tudo com os mercados mais antigos (treino) e avaliamos nos mais recentes (teste: $997$ mercados, a partir de novembro de 2025). Nenhum evento aparece nos dois lados.
+        \item \textbf{Uma segunda previsão.} Corrigimos o preço do mercado com um ajuste simples, feito só no treino. Ela serve apenas para ter uma previsão diferente do mercado e aplicar o dicionário.
+        \item \textbf{A medida.} Bits por mercado do código que usa cada previsão: quanto menor, melhor. A incerteza vem de reamostrar eventos inteiros, e dá uma faixa plausível (intervalo de confiança de $95\%$).
+    \end{itemize}
+\end{frame}
+
+\begin{frame}{Como foi gerado: bits por mercado}
+    \small
+    \begin{itemize}\setlength{\itemsep}{9pt}
+        \item Para cada mercado do período de teste, calculamos quantos bits o código gasta para descrever o resultado (YES ou NO), usando cada previsão. Depois tiramos a média.
+        \item Dados reais: os $997$ mercados mais recentes da Polymarket, que ficaram de fora do ajuste. Comparamos três previsões: $50/50$ (sem informação), o preço do mercado e a previsão corrigida.
+        \item O gráfico mostra os bits médios por mercado de cada previsão. Quanto menor a barra, melhor a compressão.
+    \end{itemize}
+\end{frame}
+
+\begin{frame}{Resultado: o mercado já comprime quase tudo}
+    \begin{columns}[c]
+        \column{0.55\textwidth}
+        \includegraphics[width=\textwidth]{fig3b_esq.png}
+        \column{0.42\textwidth}
+        \small
+        \begin{itemize}\setlength{\itemsep}{6pt}
+            \item Chutar $50/50$ custa $1$ bit por mercado; usar o preço do mercado custa só $0{,}101$ bit.
+            \item A previsão corrigida custa $0{,}099$ bit: quase igual.
+            \end{itemize}
+    \end{columns}
+\end{frame}
+
+\begin{frame}{Como foi gerado: a economia de bits}
+    \small
+    \begin{itemize}\setlength{\itemsep}{9pt}
+        \item Para cada mercado de teste, subtraímos os bits do código da previsão corrigida dos bits do código do mercado. A média é a economia por mercado.
+        \item Dados reais: os mesmos $997$ mercados de teste. Para medir a incerteza, reamostramos eventos inteiros, já que os mercados de um mesmo evento são dependentes, e tomamos a faixa que contém $95\%$ dos resultados.
+        \item Cada linha usa um limite mínimo $\varepsilon$ diferente para as probabilidades (evita apostas extremas). O ponto é a economia média e a barra, a faixa de incerteza; a linha cinza vertical é o zero, ou seja, nenhuma economia.
+    \end{itemize}
+\end{frame}
+
+\begin{frame}{Resultado: a correção não se distingue do mercado}
+    \begin{columns}[c]
+        \column{0.55\textwidth}
+        \includegraphics[width=\textwidth]{fig3b_dir.png}
+        \column{0.42\textwidth}
+        \small
+        \begin{itemize}\setlength{\itemsep}{6pt}
+            \item A previsão corrigida economiza cerca de $0{,}002$ bit por mercado, mas a faixa de incerteza vai de $-0{,}004$ a $+0{,}007$ e inclui zero.
+            \item Não dá para afirmar que ela é melhor. Mudar o limite mínimo $\varepsilon$ aplicado às probabilidades não altera isso.
+            \end{itemize}
+    \end{columns}
+\end{frame}
+
+\begin{frame}{Como foi gerado: dois acumulados}
+    \small
+    \begin{itemize}\setlength{\itemsep}{9pt}
+        \item Percorremos os mercados de teste na ordem em que fecharam e, em cada um, calculamos duas coisas: os bits economizados pela previsão corrigida e o crescimento de Kelly de quem apostou com ela contra o preço do mercado.
+        \item Dados reais: os $997$ mercados de teste. A aposta é de papel: não há custos, spread nem limites de tamanho, então não representa um patrimônio real.
+        \item O gráfico soma cada uma das duas quantidades ao longo do tempo. Se a identidade vale, as duas curvas são uma só.
+    \end{itemize}
+\end{frame}
+
+\begin{frame}{Resultado: a identidade vale nos dados reais}
+    \begin{columns}[c]
+        \column{0.55\textwidth}
+        \includegraphics[width=\textwidth]{fig3c_esq.png}
+        \column{0.42\textwidth}
+        \small
+        \begin{itemize}\setlength{\itemsep}{6pt}
+            \item Somando contrato a contrato, os bits economizados e o crescimento de Kelly são a \textbf{mesma curva}.
+            \item Não é patrimônio real: não há custos, spread nem limites de tamanho.
+            \end{itemize}
+    \end{columns}
+\end{frame}
+
+\begin{frame}{Como foi gerado: Kelly fracionário em dados reais}
+    \small
+    \begin{itemize}\setlength{\itemsep}{9pt}
+        \item Repetimos a ideia de Q2 nos dados reais: em vez de apostar com a previsão corrigida inteira, usamos uma mistura entre o preço do mercado e ela, com fração $\lambda$ de $0$ a $2$.
+        \item Dados reais: os $997$ mercados de teste. Para cada $\lambda$, calculamos o crescimento médio por mercado (em milésimos de bit) e a faixa de incerteza de $95\%$, reamostrando eventos inteiros.
+        \item No gráfico, a linha azul é o crescimento médio e a área azul, a faixa de incerteza. A região cinza, com $\lambda>1$, é onde a aposta vai além da própria previsão corrigida.
+    \end{itemize}
+\end{frame}
+
+\begin{frame}{Resultado: uma fração do modelo dá a mesma colina}
+    \begin{columns}[c]
+        \column{0.55\textwidth}
+        \includegraphics[width=\textwidth]{fig3c_dir.png}
+        \column{0.42\textwidth}
+        \small
+        \begin{itemize}\setlength{\itemsep}{6pt}
+            \item Apostar uma fração $\lambda$ do modelo dá a colina de Q2: o crescimento médio é máximo perto de $\lambda=1$.
+            \item Mas a faixa de incerteza (área azul) é grande: nos dados reais, o ganho é pequeno diante do ruído.
+            \end{itemize}
+    \end{columns}
+\end{frame}
+
+\begin{frame}{Como foi gerado: a calibração}
+    \small
+    \begin{itemize}\setlength{\itemsep}{9pt}
+        \item Agrupamos os mercados de teste por previsão, em faixas de $0{,}1$, e, em cada faixa, contamos que fração terminou em YES. Só entram faixas com pelo menos $5$ mercados.
+        \item Dados reais: os $997$ mercados de teste, para o preço do mercado e para a previsão corrigida.
+        \item No gráfico, o eixo horizontal é a previsão média da faixa e o vertical, a frequência observada de YES. A diagonal é a calibração perfeita: quanto mais perto dela, melhor.
+    \end{itemize}
+\end{frame}
+
+\begin{frame}{Resultado: o mercado já é quase calibrado}
+    \begin{columns}[c]
+        \column{0.52\textwidth}
+        \includegraphics[width=\textwidth]{fig3a_calibracao.png}
+        \column{0.45\textwidth}
+        \small
+        \begin{itemize}\setlength{\itemsep}{3pt}
+            \item \emph{Calibrado}: dos mercados com previsão $0{,}3$, cerca de $30\%$ terminam em YES.
+            \item O mercado fica perto da diagonal, sobretudo onde há muitos dados.
+            \item Numa conta aproximada, por faixas: cerca de $0{,}09$ bit é incerteza que sobra mesmo com boa calibração; só cerca de $0{,}015$ vem de falta de calibração. Por isso o ganho possível é pequeno.
+        \end{itemize}
+    \end{columns}
+\end{frame}
+
+\begin{frame}{Um exemplo real}
+    \small
+    \emph{``US x Venezuela military engagement by March 31, 2026?''}, fechado em $03/01/2026$.
+    \begin{itemize}\setlength{\itemsep}{6pt}
+        \item O mercado dava $40{,}5\%$ de chance ao YES. A previsão corrigida dava $45{,}2\%$.
+        \item Kelly apostaria cerca de $8\%$ do capital no YES.
+        \item O evento ocorreu. O capital seria multiplicado por $1{,}115$, um crescimento de $0{,}157$ bit.
+        \item Em compressão: o código do mercado gasta $1{,}304$ bits para esse resultado e o da previsão corrigida, $1{,}147$. A diferença também é $0{,}157$ bit.
+    \end{itemize}
+    \vspace{0.1cm}
+    O crescimento de capital e os bits economizados são o mesmo número, como diz a identidade.
+\end{frame}

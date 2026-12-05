@@ -1,0 +1,135 @@
+\section[Kelly]{O critério de Kelly}
+
+\begin{frame}{O critério de Kelly}
+    Imagine um jogo favorável que pode ser repetido muitas vezes. A cada rodada, quanto do capital apostar?
+    \vspace{0.5cm}
+    \begin{itemize}\setlength{\itemsep}{12pt}
+        \item \textbf{Tudo:} rende mais em média, mas uma única derrota zera o capital.
+        \item \textbf{Muito pouco:} é seguro, mas o capital cresce devagar.
+    \end{itemize}
+    \vspace{0.5cm}
+    O \textbf{critério de Kelly} (1956) escolhe a fração do capital que maximiza o crescimento a longo prazo.
+\end{frame}
+
+\begin{frame}{Aposta binária e capital multiplicativo}
+    Seja $p$ a probabilidade de vitória, $b>0$ o lucro líquido por unidade apostada e $f$ a fração do patrimônio $W_t$ que se aposta a cada rodada:
+    \[
+        W_{t+1}=W_t\,X_t,\qquad
+        X_t=\begin{cases}1+bf & \text{com probabilidade } p,\\ 1-f & \text{com probabilidade } 1-p.\end{cases}
+    \]
+    \small
+    $X_t$ é o \textbf{fator de crescimento} da rodada $t$: apostamos $fW_t$; se vencemos, ganhamos $b\,fW_t$ (o patrimônio vira $W_t(1+bf)$); se perdemos, perdemos $fW_t$ (vira $W_t(1-f)$).
+\end{frame}
+
+\begin{frame}{Do produto à taxa de crescimento}
+    \small
+    \setlength{\abovedisplayskip}{3pt}\setlength{\belowdisplayskip}{3pt}
+    Aplicando $W_{t+1}=W_tX_t$ a cada rodada, o patrimônio evolui por \textbf{produto}:
+    \[
+        W_n=W_0\,X_0X_1\cdots X_{n-1} .
+    \]
+    \textbf{1. Produto vira soma.} O logaritmo transforma produto em soma:
+    \[
+        \lgg\frac{W_n}{W_0}=\lgg X_0+\lgg X_1+\dots+\lgg X_{n-1}=\sum_{t=0}^{n-1}\lgg X_t .
+    \]
+    O resultado é medido em bits: $\lgg(W_n/W_0)=1$ significa que o capital dobrou.
+
+    \medskip
+    \textbf{2. Taxa de crescimento por rodada.} Dividindo por $n$, temos o \emph{expoente médio por rodada}:
+    \[
+        r_n=\frac1n\lgg\frac{W_n}{W_0}=\frac1n\sum_{t=0}^{n-1}\lgg X_t ,
+        \qquad\text{ou seja,}\qquad
+        W_n=W_0\,2^{\,n\,r_n}.
+    \]
+    Ex.: $r_n=0{,}1$ significa que o capital é multiplicado, em média, por $2^{0{,}1}\approx1{,}07$ a cada rodada.
+\end{frame}
+
+\begin{frame}{Qual é a taxa para $n$ grande?}
+    \small
+    Mantendo $f$ constante, os $X_t$ são independentes e identicamente distribuídos (i.i.d.), e $r_n$ é a \emph{média} de $\lgg X_t$ em $n$ rodadas. Pela Lei Forte dos Grandes Números (LFGN),
+    \[
+        r_n\ \longrightarrow\ \E[\lgg X_t]=:g(f)
+        \qquad\text{(quase certamente).}
+    \]
+    Logo, para $n$ grande,
+    \[
+        W_n\approx W_0\,2^{\,n\,g(f)} :
+    \]
+    o capital cresce (se $g(f)>0$) ou decai (se $g(f)<0$) exponencialmente, à taxa $g(f)$ bits por rodada.
+
+    \medskip
+    Ou seja, a fração $f$ determina $g(f)$, e \textbf{maximizar $g$ é maximizar o crescimento de longo prazo}. Esse é o critério de Kelly.
+\end{frame}
+
+\begin{frame}{A função objetivo}
+    \small
+    Vimos que $g(f)=\E[\lgg X_t]$. Como $X_t$ vale $1+bf$ com probabilidade $p$ e $1-f$ com probabilidade $1-p$ (slide 15), a esperança tem só dois termos. Para $0<p<1$, $b>0$ e $0\le f<1$:
+    \[
+        g(f)=\E[\lgg X_t]=p\,\lgg(1+bf)+(1-p)\,\lgg(1-f).
+    \]
+    É esta a função que queremos maximizar em $f$.
+    \begin{itemize}
+        \item $g(0)=0$;
+        \item $g(f)\to-\infty$ quando $f\to1$ (apostar tudo e perder zera o capital);
+        \item $g$ é estritamente côncava:
+        \[
+            g''(f)=-\frac1{\ln 2}\left[\frac{p\,b^2}{(1+bf)^2}+\frac{1-p}{(1-f)^2}\right]<0 .
+        \]
+    \end{itemize}
+\end{frame}
+
+\begin{frame}{Dedução de $f^*$ (1): o ponto crítico}
+    \footnotesize
+    \setlength{\abovedisplayskip}{3pt}\setlength{\belowdisplayskip}{3pt}
+    Como $g$ é côncava, ela tem um único máximo, no ponto em que a derivada se anula. Derivando $g(f)=p\lgg(1+bf)+(1-p)\lgg(1-f)$ em relação a $f$ (e lembrando que $\frac{d}{dx}\lgg x=\frac1{x\ln 2}$):
+    \[
+        g'(f)=\frac1{\ln 2}\left[\frac{pb}{1+bf}-\frac{1-p}{1-f}\right].
+    \]
+    Igualando a zero, os dois termos entre colchetes ficam iguais; multiplicando os dois lados por $(1+bf)(1-f)$ para eliminar as frações,
+    \[
+        pb\,(1-f)=(1-p)(1+bf).
+    \]
+    Expandindo os dois lados, $pb-pbf=(1-p)+(1-p)bf$. Passando os termos com $f$ para a direita,
+    \[
+        pb-(1-p)=pbf+(1-p)bf=bf\,\bigl[p+(1-p)\bigr]=bf,
+    \]
+    e, dividindo por $b$, obtemos o ponto crítico
+    \[
+        f=\frac{bp-(1-p)}{b}.
+    \]
+\end{frame}
+
+\begin{frame}{Dedução de $f^*$ (2): o significado do ponto crítico}
+    Obtivemos o ponto crítico
+    \[
+        f=\frac{bp-(1-p)}{b}.
+    \]
+    O numerador $bp-(1-p)$ é o lucro esperado por unidade apostada, isto é, a \emph{vantagem} do apostador.
+
+    \medskip
+    Se a vantagem é positiva, $f$ é positivo e menor que $1$ (pois $p<1$ e $b>0$). Logo $f$ está no domínio de $g$ e, pela concavidade, é o seu máximo.
+\end{frame}
+
+\begin{frame}{Dedução de $f^*$ (3): sem vantagem e o resultado}
+    Se a vantagem é nula ou negativa, o ponto crítico não é positivo. Mas, em $f=0$,
+    \[
+        g'(0)=\frac{bp-(1-p)}{\ln 2}\le0,
+    \]
+    e como $g$ é côncava, $g'$ só diminui: $g$ decresce para todo $f>0$. O melhor é então $f=0$, ou seja, não apostar.
+
+    Juntando os dois casos, obtemos a fração de Kelly:
+    \[
+        \boxed{\ f^*=\max\Bigl\{0,\ \frac{bp-(1-p)}{b}\Bigr\}\ } .
+    \]
+    Por exemplo, com $b=1$ e $p=0{,}6$, temos $f^*=2p-1=20\%$.
+\end{frame}
+
+\begin{frame}{Limites do critério de Kelly}
+    \begin{itemize}\setlength{\itemsep}{9pt}
+        \item O critério de Kelly pressupõe que $p$ é \textbf{conhecido}. Com $p$ estimado, o erro se amplifica: para $b=1$, um erro de 5 pontos percentuais em $p$ vira 10 pontos em $f^*=2p-1$.
+        \item Estimativas ruidosas levam a apostas grandes demais.
+        \item Ser ótimo no longo prazo \textbf{não} impede \emph{drawdowns} grandes (quedas do capital em relação ao maior valor já atingido).
+    \end{itemize}
+    \vspace{0.4cm}
+    Essas limitações levam a duas perguntas, que guiam o restante da apresentação. O que acontece quando apostamos uma fração diferente de $f^*$ (Q2)? E quanto custa estimar $p$ enquanto se aposta (Q3)?
+\end{frame}

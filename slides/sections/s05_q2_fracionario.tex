@@ -1,0 +1,84 @@
+\section[Q2]{Q2: modelo errado $\times$ aposta errada}
+
+\begin{frame}{Apostar menos que o Kelly é encolher o modelo}
+    \small
+    O Kelly pleno aposta a fração $f^*$ que corresponde à verdade $p$. Na prática, apostamos uma fração $\lambda$ dela: $\lambda=1$ é o Kelly pleno, $\lambda=\tfrac12$ é meio Kelly, $\lambda=2$ é o dobro.
+    \begin{itemize}\setlength{\itemsep}{7pt}
+        \item Apostar $\lambda f^*$ é o mesmo que apostar como quem acredita em um modelo entre o mercado e a verdade:
+        \[
+            q_\lambda=m+\lambda\,(p-m).
+        \]
+        \item Com $\lambda<1$, o modelo é \textbf{encolhido} em direção ao mercado. Com $\lambda>1$, é \textbf{mais extremo que a verdade}: confiança demais.
+        \item Logo, apostar a mais ou a menos é errar o modelo, e o custo é o de Q1: $\DKL{p}{q_\lambda}$ bits desperdiçados.
+    \end{itemize}
+\end{frame}
+
+\begin{frame}{Como foi gerado: o formato do crescimento}
+    \small
+    \begin{itemize}\setlength{\itemsep}{9pt}
+        \item Aqui, um \textbf{mercado} é um evento com resultado YES ou NO, com um preço $m$ (o modelo do mercado) e uma probabilidade verdadeira $p$. Para cada mercado, calculamos o crescimento médio de apostar uma fração $\lambda$ do Kelly, com $\lambda$ de $0$ a $2{,}5$, ou até o ponto em que se apostaria todo o capital. É uma conta exata, sem sorteios.
+        \item Não usamos dados reais: escolhemos cinco pares (preço $m$, probabilidade verdadeira $p$): $(0{,}5;\,0{,}52)$, $(0{,}5;\,0{,}6)$, $(0{,}6;\,0{,}7)$, $(0{,}2;\,0{,}3)$ e $(0{,}9;\,0{,}95)$.
+        \item No gráfico, o eixo horizontal é $\lambda$ (1 é o Kelly pleno) e o vertical é o crescimento como fração do máximo possível, para os mercados terem a mesma escala. As curvas coloridas são exatas; a cinza é uma aproximação simples.
+    \end{itemize}
+\end{frame}
+
+\begin{frame}{Resultado: o crescimento tem formato de colina}
+    \begin{columns}[c]
+        \column{0.55\textwidth}
+        \includegraphics[width=\textwidth]{fig1_esq_colina.png}
+        \column{0.42\textwidth}
+        \small
+        \begin{itemize}\setlength{\itemsep}{6pt}
+            \item Cada curva é um mercado. Com vantagem pequena, as curvas quase coincidem; com vantagem grande, caem mais rápido depois do pico.
+            \item O pico é no Kelly pleno ($\lambda=1$); meio Kelly já dá cerca de $75\%$ do máximo.
+            \item Perto do dobro o crescimento zera (entre $\lambda=1{,}6$ e $2{,}1$ nos cinco mercados); acima disso, o capital encolhe.
+            \end{itemize}
+    \end{columns}
+\end{frame}
+
+\begin{frame}{Como foi gerado: trajetórias simuladas}
+    \small
+    \begin{itemize}\setlength{\itemsep}{9pt}
+        \item Simulamos a aposta repetida: $5\,000$ trajetórias, cada uma com $1\,000$ apostas, para $\lambda=0{,}25$; $0{,}5$; $1$; $1{,}5$ e $2$.
+        \item Os dados são sorteados no computador: um evento com probabilidade verdadeira $p=0{,}7$ e preço $m=0{,}6$ (o Kelly pleno aposta $25\%$ do capital). Todas as trajetórias começam com o mesmo capital.
+        \item O gráfico mostra, para cada $\lambda$, o capital final em $\log_2$ (zero é o capital inicial; cada $+1$ é dobrar). A barra vai do percentil $5\%$ ao $95\%$ e o ponto é a mediana. Acima de cada barra, a fração de trajetórias que terminaram no prejuízo.
+    \end{itemize}
+\end{frame}
+
+\begin{frame}{Resultado: apostar demais leva ao prejuízo}
+    \begin{columns}[c]
+        \column{0.55\textwidth}
+        \includegraphics[width=\textwidth]{fig1_dir_simulacao.png}
+        \column{0.42\textwidth}
+        \small
+        \begin{itemize}\setlength{\itemsep}{6pt}
+            \item 5\,000 trajetórias de 1\,000 apostas, com $m=0{,}6$ e $p=0{,}7$. Cada barra é a faixa de $5\%$ a $95\%$ dos capitais finais (em $\log_2$).
+            \item Com $\lambda\le1$, quase nenhuma termina no prejuízo.
+            \item Com $\lambda=2$, $67\%$ terminam abaixo do capital inicial.
+            \end{itemize}
+    \end{columns}
+\end{frame}
+
+\begin{frame}{Como foi gerado: o custo de errar o modelo}
+    \small
+    \begin{itemize}\setlength{\itemsep}{9pt}
+        \item Um \textbf{modelo} é a probabilidade $q$ que atribuímos ao evento e usamos para apostar; ele está errado quando $q\neq p$.
+        \item Para cada modelo $q$, calculamos os bits desperdiçados por evento ao usar $q$ no lugar da verdade $p$. A conta é exata.
+        \item Fixamos $p=0{,}6$ e $m=0{,}5$ (sem dados reais). Variamos o erro $q-p$ de $-10$ a $+10$ pontos percentuais.
+        \item A curva azul é o custo exato de cada erro e a tracejada, uma parábola que o aproxima. Os pontos são apostas com fração $\lambda=0$; $0{,}5$; $1{,}5$ e $2$ do Kelly: cada aposta equivale a um modelo $q$, e todos caem sobre a curva.
+    \end{itemize}
+\end{frame}
+
+\begin{frame}{Resultado: modelo errado = aposta errada}
+    \begin{columns}[c]
+        \column{0.55\textwidth}
+        \includegraphics[width=\textwidth]{fig1b_bits_desperdicados.png}
+        \column{0.42\textwidth}
+        \small
+        \begin{itemize}\setlength{\itemsep}{6pt}
+            \item Cada ponto é uma fração $\lambda$ do Kelly, e todos caem sobre a mesma curva de bits desperdiçados de um modelo errado.
+            \item Perto do ótimo a curva é uma parábola: um erro de $5$ pontos percentuais custa só cerca de $0{,}007$ bit.
+            \item Errar o tamanho da aposta é errar o modelo.
+        \end{itemize}
+    \end{columns}
+\end{frame}

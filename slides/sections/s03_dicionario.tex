@@ -1,0 +1,163 @@
+\section[Dicionário]{O dicionário (Q1)}
+
+\begin{frame}{Compressão: o que é o modelo $a$}
+    \small
+    Um código com comprimentos $\ell_i$ equivale a um \textbf{modelo} da fonte. Definimos
+    \[
+        a_i:=2^{-\ell_i},\qquad\text{ou seja,}\qquad \ell_i=-\lgg a_i .
+    \]
+    $a_i$ é a probabilidade que o código ``supõe'' para o símbolo $x_i$: palavra curta significa símbolo tratado como provável. Como $\sum_i a_i=1$ (o código ótimo usa a árvore toda), $a$ é uma distribuição de probabilidade, que pode ser diferente da verdadeira $p$.
+
+    \medskip
+    Exemplo, o código variável do slide 4:
+    \begin{center}
+    \renewcommand{\arraystretch}{1.25}
+    \begin{tabular}{@{}lcccc@{}}
+        \toprule
+        Símbolo & A & B & C & D\\
+        \midrule
+        $\ell_i$ & 1 & 2 & 3 & 3\\
+        $a_i=2^{-\ell_i}$ & $\tfrac12$ & $\tfrac14$ & $\tfrac18$ & $\tfrac18$\\
+        $p_i$ & $\tfrac12$ & $\tfrac14$ & $\tfrac18$ & $\tfrac18$\\
+        \bottomrule
+    \end{tabular}
+    \end{center}
+    Aqui $a=p$: o modelo do código coincide com a fonte.
+\end{frame}
+
+\begin{frame}{Compressão: o comprimento médio em termos de $a$}
+    \small
+    Com $\ell_i=-\lgg a_i$, o comprimento médio do código é
+    \[
+        L(a)=\sum_i p_i\,\ell_i=-\sum_i p_i\lgg a_i .
+    \]
+    Minimizar $L(a)$ é o mesmo que maximizar $\sum_i p_i\lgg a_i$:
+    \[
+        \min_a L(a)\quad\Longleftrightarrow\quad\max_{a}\ \sum_i p_i\lgg a_i .
+    \]
+    \medskip
+    Ou seja, \textbf{escolher um código é escolher um modelo $a$ da fonte}. Os $a_i$ são as variáveis, e a restrição é $\sum_i a_i=1$.
+\end{frame}
+
+\begin{frame}{Aposta: o jogo}
+    \small
+    Agora considere um jogo com resultados mutuamente exclusivos $x_1,\dots,x_m$ (exatamente um ocorre), com probabilidades $p_i$.
+    \begin{itemize}\setlength{\itemsep}{8pt}
+        \item $a_i$: fração do capital apostada em $x_i$. Todo o capital é alocado, então $\sum_i a_i=1$.
+        \item $o_i$: pagamento bruto por unidade apostada em $x_i$, se $x_i$ ocorre (e $0$ caso contrário).
+    \end{itemize}
+    \vspace{0.2cm}
+    Se $x_i$ ocorre, o capital é multiplicado por $a_io_i$.
+
+    \medskip
+    O apostador também tem um \textbf{modelo} $a$: a fração apostada em $x_i$ mostra o quanto ele ``acredita'' em $x_i$. Apostar muito em $x_i$ equivale a tratá-lo como provável, como o código faz com palavras curtas.
+\end{frame}
+
+\begin{frame}{Aposta: a taxa de crescimento em termos de $a$}
+    \small
+    \setlength{\abovedisplayskip}{3pt}\setlength{\belowdisplayskip}{3pt}
+    Repetimos o jogo $n$ vezes, sempre com a mesma divisão $a$ do capital. Seja $N_i$ o número de rodadas em que $x_i$ ocorre; em cada uma delas o capital é multiplicado por $a_io_i$. Então a taxa de crescimento por rodada (em bits) é
+    \[
+        \frac1n\lgg\frac{W_n}{W_0}=\frac1n\sum_i N_i\lgg(a_io_i).
+    \]
+    Pela Lei Forte dos Grandes Números, $N_i/n\to p_i$, e a taxa converge a
+    \[
+        W(a)=\sum_i p_i\lgg(a_io_i)=\underbrace{\sum_i p_i\lgg o_i}_{\text{não depende de }a}+\sum_i p_i\lgg a_i .
+    \]
+    Só o segundo termo depende de como dividimos o capital. Logo,
+    \[
+        \max_a W(a)\quad\Longleftrightarrow\quad\max_{a}\ \sum_i p_i\lgg a_i .
+    \]
+    É o mesmo problema da compressão.
+\end{frame}
+
+\begin{frame}{O mesmo problema nos dois mundos}
+    \small
+    Os dois problemas maximizam a mesma função, $\sum_i p_i\lgg a_i$, sobre as mesmas variáveis: $a_i\ge0$ com $\sum_i a_i=1$.
+    \vspace{0.2cm}
+    \begin{center}
+    \renewcommand{\arraystretch}{1.5}
+    \begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.20\textwidth}>{\raggedright\arraybackslash}p{0.44\textwidth}>{\raggedright\arraybackslash}p{0.31\textwidth}@{}}
+        \toprule
+        & \textbf{Compressão} & \textbf{Aposta}\\
+        \midrule
+        $a_i$ & $2^{-\ell_i}$ (o modelo do código) & fração do capital em $x_i$\\[3pt]
+        $\sum_i a_i=1$ & Kraft, árvore inteira & todo o capital alocado\\[3pt]
+        Objetivo & minimizar $-\sum p_i\lgg a_i$ & maximizar $\text{const.}+\sum p_i\lgg a_i$\\
+        \bottomrule
+    \end{tabular}
+    \end{center}
+    \vspace{0.15cm}
+    Em ambos, damos mais peso ao que é mais provável: código curto para $x_i$ equivale a apostar muito em $x_i$. A solução é $a_i=p_i$ (provado a seguir).
+\end{frame}
+
+\begin{frame}{Quanto custa errar o modelo? A divergência $D_{\mathrm{KL}}$}
+    \small
+    Se o modelo $a$ difere da verdade $p$, perdemos algo. Medimos essa perda com a \textbf{divergência de Kullback--Leibler}:
+    \[
+        \DKL{p}{a}:=\sum_i p_i\lgg\frac{p_i}{a_i}.
+    \]
+    Como $\lgg\frac{p_i}{a_i}=\lgg\frac1{a_i}-\lgg\frac1{p_i}$, cada termo compara dois comprimentos: o do código que usa $a$ e o do código que usa $p$. Assim, $\DKL{p}{a}$ é o \emph{excesso médio de bits} por usar $a$ no lugar de $p$.
+\end{frame}
+
+\begin{frame}{A identidade central}
+    \begin{tcolorbox}[enhanced,colback=white,colframe=white,boxrule=0pt,sharp corners,
+        borderline west={3pt}{0pt}{secondaryColor},left=12pt,top=8pt,bottom=8pt]
+        \textbf{\color{primaryColor}Bits desperdiçados $=$ crescimento perdido.} Para qualquer modelo $a$,
+        \[
+            L(a)-L(p)\;=\;W(p)-W(a)\;=\;\DKL{p}{a}.
+        \]
+    \end{tcolorbox}
+    \vspace{0.1cm}
+    \small
+    \begin{itemize}\setlength{\itemsep}{5pt}
+        \item $L(a)$: comprimento médio do código do modelo $a$ (bits por símbolo). $L(p)$ é o do código ideal. A diferença são os \textbf{bits desperdiçados}.
+        \item $W(a)$: \textbf{taxa de crescimento} do capital de quem aposta segundo $a$ (bits por rodada; $1$ bit é dobrar o capital). $W(p)$ é a de quem usa a verdade. A diferença é o \textbf{crescimento perdido}.
+        \item Os dois custos são iguais a $\DKL{p}{a}$: cada bit desperdiçado na compressão é um bit de crescimento perdido na aposta.
+    \end{itemize}
+\end{frame}
+
+\begin{frame}{Por que a identidade vale}
+    \small
+    \setlength{\abovedisplayskip}{3pt}\setlength{\belowdisplayskip}{3pt}
+    \textbf{Na compressão}, usamos $L(a)=-\sum_i p_i\lgg a_i$ e $L(p)=-\sum_i p_i\lgg p_i$ (a entropia $H(p)$). Subtraindo,
+    \[
+        L(a)-L(p)=\sum_i p_i\lgg p_i-\sum_i p_i\lgg a_i=\sum_i p_i\lgg\frac{p_i}{a_i}=\DKL{p}{a}.
+    \]
+    \textbf{Na aposta}, usamos $W(a)=\sum_i p_i\lgg(a_io_i)$ e $W(p)=\sum_i p_i\lgg(p_io_i)$. Subtraindo, o termo $\sum_i p_i\lgg o_i$ aparece nos dois e se cancela:
+    \[
+        W(p)-W(a)=\sum_i p_i\lgg p_i-\sum_i p_i\lgg a_i=\sum_i p_i\lgg\frac{p_i}{a_i}=\DKL{p}{a}.
+    \]
+    As duas contas terminam na mesma expressão. Por isso errar o modelo custa o mesmo nos dois mundos, e as odds $o_i$ não influenciam a perda.
+\end{frame}
+
+\begin{frame}{A divergência nunca é negativa (Gibbs)}
+    \small
+    Queremos mostrar que, para distribuições $p$ e $a$, $\DKL{p}{a}\ge0$, com igualdade se, e somente se, $a=p$. A ferramenta é a \textbf{desigualdade de Jensen}: seja $\varphi$ uma função côncava qualquer (o gráfico fica acima de qualquer corda que liga dois de seus pontos, como o do logaritmo), $x_i$ números do seu domínio e $p_i$ pesos que somam $1$. Então
+    \[
+        \sum_i p_i\,\varphi(x_i)\ \le\ \varphi\Bigl(\sum_i p_i\,x_i\Bigr).
+    \]
+    Em palavras: a média dos valores de $\varphi$ é no máximo o valor de $\varphi$ na média. O logaritmo é côncavo.\end{frame}
+
+\begin{frame}{A divergência nunca é negativa (Gibbs): a conta}
+    \small
+    Aplicamos Jensen com $\varphi=\lgg$ e $x_i=\frac{a_i}{p_i}$:
+    \[
+        -\DKL{p}{a}=\sum_i p_i\lgg\frac{a_i}{p_i}\ \le\ \lgg\Bigl(\sum_i p_i\,\frac{a_i}{p_i}\Bigr)=\lgg\sum_i a_i=\lgg1=0 .
+    \]
+    Logo $-\DKL{p}{a}\le0$, isto é, $\DKL{p}{a}\ge0$.
+
+    \medskip
+    A igualdade em Jensen (logaritmo estritamente côncavo) só ocorre se todos os $x_i$ forem iguais, isto é, $\frac{a_i}{p_i}=c$ para todo $i$. Como $\sum a_i=\sum p_i=1$, temos $c=1$, ou seja, $a=p$.
+\end{frame}
+
+\begin{frame}{O melhor modelo é a verdade}
+    \small
+    Pela identidade central, usar um modelo $a$ custa $\DKL{p}{a}\ge0$ em relação a usar $p$:
+    \begin{itemize}\setlength{\itemsep}{8pt}
+        \item \textbf{Compressão:} $L(a)-L(p)=\DKL{p}{a}\ge0$, então nenhum código tem comprimento médio menor que o do código de $p$.
+        \item \textbf{Aposta:} $W(p)-W(a)=\DKL{p}{a}\ge0$, então nenhuma divisão do capital cresce mais que a de $a=p$.
+    \end{itemize}
+    \vspace{0.2cm}
+    Os dois problemas têm, portanto, a mesma solução: $a=p$. No código, $\ell_i=-\lgg p_i$ (como na dedução por Lagrange); na aposta, apostar em cada resultado uma fração do capital igual à sua probabilidade, qualquer que seja o pagamento $o_i$ (desde que todo o capital seja apostado).
+\end{frame}

@@ -1,0 +1,35 @@
+\section[Mercados]{Mercados preditivos}
+
+\begin{frame}{Contratos binários}
+    \small
+    \begin{itemize}\setlength{\itemsep}{4pt}
+        \item O contrato \textbf{YES} paga 1 se o evento ocorre e 0 caso contrário; o \textbf{NO} paga o complemento.
+        \item Em plataformas de mercados preditivos como a Polymarket, ordens de compra e venda são casadas em um livro de ofertas e o preço varia até a liquidação.
+        \item O \textbf{preço} $m$ (entre 0 e 1) é quanto se paga hoje por um YES. Exemplo: com $m=0{,}60$, se o evento ocorre o lucro é 0,40; se não, a perda é 0,60.
+        \item Lucro líquido por unidade investida: $b=\dfrac{1-m}{m}$.
+    \end{itemize}
+    \vspace{0.1cm}
+    Num mercado ideal, sem atritos, $m$ é lido como a probabilidade que o mercado atribui ao evento. Na prática, o preço \emph{não} é a probabilidade verdadeira: crenças, liquidez, custos e aversão ao risco entram.
+\end{frame}
+
+\begin{frame}{Do preço à aposta}
+    \small
+    \begin{itemize}\setlength{\itemsep}{8pt}
+        \item O preço $m$ de um contrato YES é a probabilidade que o mercado atribui ao evento: é o \textbf{modelo do mercado}.
+        \item Se você acredita em uma probabilidade $q$ diferente, compra YES quando $q>m$ e NO quando $q<m$. Quanto maior a diferença, maior a fração do capital apostada (a fração de Kelly).
+        \item Se o evento ocorre, o capital é multiplicado por $q/m$; se não ocorre, por $(1-q)/(1-m)$.
+    \end{itemize}
+\end{frame}
+
+\begin{frame}{Por que o ganho é a diferença de dois erros}
+    \small
+    Seja $p$ a probabilidade verdadeira do evento. A cada aposta, o capital é multiplicado por $q/m$ com probabilidade $p$ e por $(1-q)/(1-m)$ com probabilidade $1-p$. O crescimento médio, em bits, é
+    \[
+        G=p\log_2\frac{q}{m}+(1-p)\log_2\frac{1-q}{1-m}.
+    \]
+    Escrevendo $\dfrac{q}{m}=\dfrac{p}{m}\cdot\dfrac{q}{p}$ (e o mesmo para o complemento), cada termo se separa em dois:
+    \[
+        \boxed{\ G=\DKL{p}{m}-\DKL{p}{q}\ }
+    \]
+    O primeiro termo é o que o mercado desperdiça por não conhecer $p$; o segundo, o que você desperdiça. Ou seja: o ganho é o quanto o mercado erra menos o quanto você erra, em bits desperdiçados.
+\end{frame}

@@ -1,0 +1,43 @@
+# --- Planos e arquivos de contexto (uso interno, não versionar) ---
+plano_*.md
+.claude/
+CLAUDE.md
+
+# --- Python ---
+__pycache__/
+*.pyc
+.pytest_cache/
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# --- LaTeX (slides) ---
+slides/*.aux
+slides/*.bbl
+slides/*.bcf
+slides/*.blg
+slides/*.fdb_latexmk
+slides/*.fls
+slides/*.log
+slides/*.nav
+slides/*.out
+slides/*.run.xml
+slides/*.snm
+slides/*.toc
+slides/*.vrb
+slides/*.synctex.gz
+# o PDF compilado é regenerável; remova a linha abaixo para versioná-lo
+slides/main.pdf
+
+# --- Sistema ---
+.DS_Store
+Thumbs.db
+
+# --- Scripts auxiliares soltos na raiz (recortes de figuras e edições dos slides) ---
+/conv.py
+/ins.py
+/fix3b.py
+
+# --- Slides: log de compilação e backup de tema ---
+slides/build.log
+slides/tema_boadilla_backup.tex.txt

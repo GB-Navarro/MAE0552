@@ -1,0 +1,461 @@
+source,id,event,question,close_ts,sched_end_ts,volume,y,m24
+kalshi_macro,KXCPI-26JUL-T-0.3,KXCPI-26JUL,Will CPI rise more than -0.3% in July 2026?,1786537500,1786542960,18237.51,1,0.99
+kalshi_macro,KXCPI-26JUN-T-0.3,KXCPI-26JUN,Will CPI rise more than -0.3% in June 2026?,1784031900,1784037360,86340.24,0,0.92
+kalshi_macro,KXCPI-26JUN-T-0.2,KXCPI-26JUN,Will CPI rise more than -0.2% in June 2026?,1784031900,1784037360,131591.95,0,0.42
+kalshi_macro,KXCPI-26APR-T0.8,KXCPI-26APR,Will CPI rise more than 0.8% in April 2026?,1778588700,1778594160,64035.11,0,0.01
+kalshi_macro,KXCPI-26APR-T0.7,KXCPI-26APR,Will CPI rise more than 0.7% in April 2026?,1778588700,1778594160,115523.02,0,0.06
+kalshi_macro,KXCPI-26APR-T0.6,KXCPI-26APR,Will CPI rise more than 0.6% in April 2026?,1778588700,1778594160,194680.38,0,0.26
+kalshi_macro,KXCPI-26MAR-T1.3,KXCPI-26MAR,Will CPI rise more than 1.3% in March 2026?,1775823900,1775829360,46415.0,0,0.06
+kalshi_macro,KXCPI-26MAR-T1.2,KXCPI-26MAR,Will CPI rise more than 1.2% in March 2026?,1775823900,1775829360,106227.0,0,0.07
+kalshi_macro,KXCPI-26MAR-T1.1,KXCPI-26MAR,Will CPI rise more than 1.1% in March 2026?,1775823900,1775829360,116250.0,0,0.03
+kalshi_macro,KXCPI-26MAR-T1.0,KXCPI-26MAR,Will CPI rise more than 1.0% in March 2026?,1775823900,1775829360,177666.62,0,0.11
+kalshi_macro,KXCPI-26MAR-T0.9,KXCPI-26MAR,Will CPI rise more than 0.9% in March 2026?,1775823900,1775829360,164894.11,0,0.3
+kalshi_macro,KXCPI-26MAR-T0.8,KXCPI-26MAR,Will CPI rise more than 0.8% in March 2026?,1775823900,1775829360,221152.04,1,0.68
+kalshi_macro,KXCPI-26MAR-T0.7,KXCPI-26MAR,Will CPI rise more than 0.7% in March 2026?,1775823900,1775829360,252796.55,1,0.93
+kalshi_macro,KXCPI-26AUG-T0.4,KXCPI-26AUG,Will CPI rise more than 0.4% in August 2026?,1789129500,1789134960,88559.77,0,0.14
+kalshi_macro,KXCPI-26AUG-T0.3,KXCPI-26AUG,Will CPI rise more than 0.3% in August 2026?,1789129500,1789134960,92858.2,1,0.59
+kalshi_macro,KXCPI-26AUG-T0.2,KXCPI-26AUG,Will CPI rise more than 0.2% in August 2026?,1789129500,1789134960,82215.68,1,0.92
+kalshi_macro,KXCPI-26AUG-T0.1,KXCPI-26AUG,Will CPI rise more than 0.1% in August 2026?,1789129500,1789134960,62213.56,1,0.97
+kalshi_macro,KXCPI-26JUL-T0.3,KXCPI-26JUL,Will CPI rise more than 0.3% in July 2026?,1786537500,1786542960,65567.38,0,0.02
+kalshi_macro,KXCPI-26JUL-T0.2,KXCPI-26JUL,Will CPI rise more than 0.2% in July 2026?,1786537500,1786542960,93621.43,0,0.07
+kalshi_macro,KXCPI-26JUL-T0.1,KXCPI-26JUL,Will CPI rise more than 0.1% in July 2026?,1786537500,1786542960,245026.56,0,0.15
+kalshi_macro,KXCPI-26JUL-T-0.1,KXCPI-26JUL,Will CPI rise more than -0.1% in July 2026?,1786537500,1786542960,147952.35,1,0.9
+kalshi_macro,KXCPI-26JUL-T0.0,KXCPI-26JUL,Will CPI rise more than 0.0% in July 2026?,1786537500,1786542960,491199.07,1,0.61
+kalshi_macro,KXCPI-26JUN-T-0.1,KXCPI-26JUN,Will CPI rise more than -0.1% in June 2026?,1784031900,1784037360,177058.47,0,0.13
+kalshi_macro,KXCPI-26JUN-T0.0,KXCPI-26JUN,Will CPI rise more than 0.0% in June 2026?,1784031900,1784037360,141319.0,0,0.03
+kalshi_macro,KXCPI-26MAY-T0.5,KXCPI-26MAY,Will CPI rise more than 0.5% in May 2026?,1781094300,1781099760,96303.66,0,0.25
+kalshi_macro,KXCPI-26MAY-T0.4,KXCPI-26MAY,Will CPI rise more than 0.4% in May 2026?,1781094300,1781099760,88853.78,1,0.82
+kalshi_macro,KXCPI-26MAY-T0.3,KXCPI-26MAY,Will CPI rise more than 0.3% in May 2026?,1781094300,1781099760,42618.27,1,0.96
+kalshi_macro,KXCPI-26APR-T0.5,KXCPI-26APR,Will CPI rise more than 0.5% in April 2026?,1778588700,1778594160,216458.73,1,0.64
+kalshi_macro,KXCPI-26APR-T0.4,KXCPI-26APR,Will CPI rise more than 0.4% in April 2026?,1778588700,1778594160,192805.06,1,0.91
+kalshi_macro,KXCPI-26MAR-T0.5,KXCPI-26MAR,Will CPI rise more than 0.5% in March 2026?,1775823900,1775829360,79024.0,1,0.99
+kalshi_macro,KXCPI-26FEB-T0.4,KXCPI-26FEB,Will CPI rise more than 0.4% in February 2026?,1773232140,1773237600,20516.0,0,0.06
+kalshi_macro,KXCPI-26FEB-T0.3,KXCPI-26FEB,Will CPI rise more than 0.3% in February 2026?,1773232140,1773237600,119985.0,0,0.13
+kalshi_macro,KXCPI-26FEB-T0.2,KXCPI-26FEB,Will CPI rise more than 0.2% in February 2026?,1773232140,1773237600,173822.0,1,0.44
+kalshi_macro,KXCPI-26FEB-T0.1,KXCPI-26FEB,Will CPI rise more than 0.1% in February 2026?,1773232140,1773237600,221361.0,1,0.83
+kalshi_macro,KXCPI-26FEB-T-0.1,KXCPI-26FEB,Will CPI rise more than -0.1% in February 2026?,1773232140,1773237600,17131.0,1,0.98
+kalshi_macro,KXCPI-26FEB-T0.0,KXCPI-26FEB,Will CPI rise more than 0.0% in February 2026?,1773232140,1773237600,28970.0,1,0.96
+kalshi_macro,KXCPI-26JAN-T0.4,KXCPI-26JAN,Will CPI rise more than 0.4% in January 2026?,1770989340,1770822000,37900.0,0,0.04
+kalshi_macro,KXCPI-26JAN-T0.3,KXCPI-26JAN,Will CPI rise more than 0.3% in January 2026?,1770989340,1770822000,108385.0,0,0.15
+kalshi_macro,KXCPI-26JAN-T0.2,KXCPI-26JAN,Will CPI rise more than 0.2% in January 2026?,1770989340,1770822000,162835.0,0,0.46
+kalshi_macro,KXCPI-26JAN-T0.1,KXCPI-26JAN,Will CPI rise more than 0.1% in January 2026?,1770989340,1770822000,184087.0,1,0.78
+kalshi_macro,KXCPI-26JAN-T0.0,KXCPI-26JAN,Will CPI rise more than 0.0% in January 2026?,1770989340,1770822000,80699.0,1,0.94
+kalshi_macro,KXCPI-25DEC-T0.4,KXCPI-25DEC,Will CPI rise more than 0.4% in December 2025?,1768310940,1768316400,59258.0,0,0.09
+kalshi_macro,KXCPI-25DEC-T0.3,KXCPI-25DEC,Will CPI rise more than 0.3% in December 2025?,1768310940,1768316400,179081.0,0,0.38
+kalshi_macro,KXCPI-25DEC-T0.2,KXCPI-25DEC,Will CPI rise more than 0.2% in December 2025?,1768310940,1768316400,187178.0,1,0.72
+kalshi_macro,KXCPI-25SEP-T0.4,KXCPI-25SEP,Will CPI rise more than 0.4% in September 2025?,1760531340,1760536800,118719.0,0,0.19
+kalshi_macro,KXCPI-25NOV-T0.3,KXCPI-25NOV,Will CPI rise more than 0.3% in November 2025?,1766064540,1765378800,218256.0,0,0.06
+kalshi_macro,KXCPI-25NOV-T0.2,KXCPI-25NOV,Will CPI rise more than 0.2% in November 2025?,1766064540,1765378800,568279.0,0,0.43
+kalshi_macro,KXCPI-25OCT-T0.3,KXCPI-25OCT,Will CPI rise more than 0.3% in October 2025?,1763040540,1763046000,9540.0,0,0.08
+kalshi_macro,KXCPI-25OCT-T0.2,KXCPI-25OCT,Will CPI rise more than 0.2% in October 2025?,1763040540,1763046000,196757.0,0,0.38
+kalshi_macro,KXCPI-25AUG-T0.4,KXCPI-25AUG,Will CPI rise more than 0.4% in August 2025?,1757593500,1757599200,185705.0,0,0.06
+kalshi_macro,KXCPI-25AUG-T0.3,KXCPI-25AUG,Will CPI rise more than 0.3% in August 2025?,1757593500,1757599200,629384.0,1,0.39
+kalshi_macro,KXCPI-25AUG-T0.2,KXCPI-25AUG,Will CPI rise more than 0.2% in August 2025?,1757593500,1757599200,432129.0,1,0.88
+kalshi_macro,KXCPI-25AUG-T0.1,KXCPI-25AUG,Will CPI rise more than 0.1% in August 2025?,1757593500,1757599200,147944.0,1,0.96
+kalshi_macro,KXCPI-25JUL-T0.3,KXCPI-25JUL,Will CPI rise more than 0.3% in July 2025?,1755001740,1755007200,505015.0,0,0.1
+kalshi_macro,KXCPI-25JUL-T0.2,KXCPI-25JUL,Will CPI rise more than 0.2% in July 2025?,1755001740,1755007200,785062.0,0,0.52
+kalshi_macro,KXCPI-25JUL-T0.1,KXCPI-25JUL,Will CPI rise more than 0.1% in July 2025?,1755001740,1755007200,682409.0,1,0.89
+kalshi_macro,KXCPI-25MAY-T0.5,KXCPI-25MAY,Will CPI rise more than 0.5% in May 2025?,1749644700,1749650400,3123.0,0,0.03
+kalshi_macro,KXCPI-25APR-T0.5,KXCPI-25APR,Will CPI rise more than 0.5% in April 2025?,1747139100,1747144800,46242.0,0,0.04
+kalshi_macro,KXCPI-25JUN-T0.2,KXCPI-25JUN,Will CPI rise more than 0.2% in June 2025?,1752582540,1752588000,487652.0,1,0.45
+kalshi_macro,KXCPI-25JUN-T0.1,KXCPI-25JUN,Will CPI rise more than 0.1% in June 2025?,1752582540,1752588000,309251.0,1,0.82
+kalshi_macro,KXCPI-25JUN-T-0.1,KXCPI-25JUN,Will CPI rise more than -0.1% in June 2025?,1752582540,1752588000,35101.0,1,0.97
+kalshi_macro,KXCPI-25MAY-T0.2,KXCPI-25MAY,Will CPI rise more than 0.2% in May 2025?,1749644700,1749650400,266304.0,0,0.12
+kalshi_macro,KXCPI-25MAY-T0.1,KXCPI-25MAY,Will CPI rise more than 0.1% in May 2025?,1749644700,1749650400,319560.0,0,0.48
+kalshi_macro,KXCPI-25MAY-T0.0,KXCPI-25MAY,Will CPI rise more than 0.0% in May 2025?,1749644700,1749650400,258923.0,1,0.96
+kalshi_macro,KXCPI-25APR-T0.3,KXCPI-25APR,Will CPI rise more than 0.3% in April 2025?,1747139100,1747144800,450885.0,0,0.16
+kalshi_macro,KXCPI-25APR-T0.2,KXCPI-25APR,Will CPI rise more than 0.2% in April 2025?,1747139100,1747144800,721127.0,0,0.6
+kalshi_macro,KXCPI-25APR-T0.1,KXCPI-25APR,Will CPI rise more than 0.1% in April 2025?,1747139100,1747144800,480831.0,1,0.87
+kalshi_macro,KXCPI-25MAR-T0.2,KXCPI-25MAR,Will CPI rise more than 0.2% in March 2025?,1744287900,1744293600,17266.0,0,0.11
+kalshi_macro,CPI-21DEC-T0.7,CPI-21DEC,Will **inflation** rise more than 0.7% in December 2021?,1641963540,1639148400,39645.0,0,0.29
+kalshi_macro,CPI-21DEC-T0.6,CPI-21DEC,Will **inflation** rise more than 0.6% in December 2021?,1641963540,1639148400,56945.0,0,0.57
+kalshi_macro,CPI-21DEC-T0.5,CPI-21DEC,Will **inflation** rise more than 0.5% in December 2021?,1641963540,1639148400,31727.0,0,0.7
+kalshi_macro,CPI-21NOV-T0.8,CPI-21NOV,Will the **Consumer Price Index** rise more than 0.8% in November 2021?,1639112340,1636556400,19024.0,0,0.27
+kalshi_macro,CPI-21NOV-T0.6,CPI-21NOV,Will the **Consumer Price Index** rise more than 0.6% in November 2021?,1639112340,1636556400,16331.0,1,0.73
+kalshi_macro,CPI-21OCT-T0.4,CPI-21OCT,Will the Consumer Price Index rise more than 0.4% in October 2021?,1636502400,1635971400,3968.0,1,0.71
+kalshi_macro,CPI-21OCT-T0.3,CPI-21OCT,Will the Consumer Price Index rise more than 0.3% in October 2021?,1636502400,1635971400,5533.0,1,0.84
+kalshi_macro,CPI-21SEP-T0.2,CPI-21SEP,Will the Consumer Price Index rise more than 0.2% in September?,1634079600,1631628000,14861.0,1,0.72
+kalshi_macro,CPI-21OCT-T0.5,CPI-21OCT,Will the Consumer Price Index rise more than 0.5% in October?,1636502400,1635971400,33756.0,1,0.57
+kalshi_macro,CPI-21JUL-T0.7,CPI-21JUL,Will the Consumer Price Index (CPI) increase by more than 0.7% in July?,1628636400,1626210000,22562.0,0,0.49
+kalshi_macro,CPI-21JUN-T0.6,CPI-21JUN,Will the Consumer Price Index (CPI) increase more than 0.6%?,1626130800,1625061600,4129.0,1,0.26
+kalshi_macro,KXFED-26SEP-T5.00,KXFED-26SEP,"Will the upper bound of the federal funds rate be above 5.00% following the Fed's Sep 16, 2026 meeting?",1789581300,1789581900,5967.85,0,0.01
+kalshi_macro,KXFED-26SEP-T4.25,KXFED-26SEP,"Will the upper bound of the federal funds rate be above 4.25% following the Fed's Sep 16, 2026 meeting?",1789581300,1789581900,93172.38,0,0.01
+kalshi_macro,KXFED-26SEP-T4.00,KXFED-26SEP,"Will the upper bound of the federal funds rate be above 4.00% following the Fed's Sep 16, 2026 meeting?",1789581300,1789581900,639949.85,0,0.01
+kalshi_macro,KXFED-26SEP-T3.75,KXFED-26SEP,"Will the upper bound of the federal funds rate be above 3.75% following the Fed's Sep 16, 2026 meeting?",1789581300,1789581900,1080771.0,1,0.85
+kalshi_macro,KXFED-26SEP-T3.50,KXFED-26SEP,"Will the upper bound of the federal funds rate be above 3.50% following the Fed's Sep 16, 2026 meeting?",1789581300,1789581900,368612.85,1,0.99
+kalshi_macro,KXFED-26SEP-T3.25,KXFED-26SEP,"Will the upper bound of the federal funds rate be above 3.25% following the Fed's Sep 16, 2026 meeting?",1789581300,1789581900,12024.39,1,0.99
+kalshi_macro,KXFED-26JUN-T4.50,KXFED-26JUN,"Will the upper bound of the federal funds rate be above 4.50% following the Fed's Jun 17, 2026 meeting?",1781718900,1781719500,29842.08,0,0.01
+kalshi_macro,KXFED-26JUN-T4.25,KXFED-26JUN,"Will the upper bound of the federal funds rate be above 4.25% following the Fed's Jun 17, 2026 meeting?",1781718900,1781719500,31841.25,0,0.01
+kalshi_macro,KXFED-26JUN-T4.00,KXFED-26JUN,"Will the upper bound of the federal funds rate be above 4.00% following the Fed's Jun 17, 2026 meeting?",1781718900,1781719500,217547.36,0,0.01
+kalshi_macro,KXFED-26JUN-T3.75,KXFED-26JUN,"Will the upper bound of the federal funds rate be above 3.75% following the Fed's Jun 17, 2026 meeting?",1781718900,1781719500,2453678.33,0,0.01
+kalshi_macro,KXFED-26JUN-T3.50,KXFED-26JUN,"Will the upper bound of the federal funds rate be above 3.50% following the Fed's Jun 17, 2026 meeting?",1781718900,1781719500,281496.14,1,0.99
+kalshi_macro,KXFED-26JUN-T3.25,KXFED-26JUN,"Will the upper bound of the federal funds rate be above 3.25% following the Fed's Jun 17, 2026 meeting?",1781718900,1781719500,151942.28,1,0.99
+kalshi_macro,KXFED-26JUN-T3.00,KXFED-26JUN,"Will the upper bound of the federal funds rate be above 3.00% following the Fed's Jun 17, 2026 meeting?",1781718900,1781719500,14577.98,1,0.99
+kalshi_macro,KXFED-26JUN-T2.75,KXFED-26JUN,"Will the upper bound of the federal funds rate be above 2.75% following the Fed's Jun 17, 2026 meeting?",1781718900,1781719500,60036.72,1,0.99
+kalshi_macro,KXFED-26JUL-T4.25,KXFED-26JUL,"Will the upper bound of the federal funds rate be above 4.25% following the Fed's Jul 29, 2026 meeting?",1785347700,1785348300,125074.75,0,0.01
+kalshi_macro,KXFED-26JUL-T4.00,KXFED-26JUL,"Will the upper bound of the federal funds rate be above 4.00% following the Fed's Jul 29, 2026 meeting?",1785347700,1785348300,597316.97,0,0.01
+kalshi_macro,KXFED-26JUL-T3.75,KXFED-26JUL,"Will the upper bound of the federal funds rate be above 3.75% following the Fed's Jul 29, 2026 meeting?",1785347700,1785348300,1341145.79,0,0.2
+kalshi_macro,KXFED-26JUL-T3.50,KXFED-26JUL,"Will the upper bound of the federal funds rate be above 3.50% following the Fed's Jul 29, 2026 meeting?",1785347700,1785348300,880159.16,1,0.99
+kalshi_macro,KXFED-26JUL-T3.25,KXFED-26JUL,"Will the upper bound of the federal funds rate be above 3.25% following the Fed's Jul 29, 2026 meeting?",1785347700,1785348300,95515.81,1,0.99
+kalshi_macro,KXFED-26APR-T4.25,KXFED-26APR,"Will the upper bound of the federal funds rate be above 4.25% following the Fed's Apr 29, 2026 meeting?",1777485300,1777485900,213360.22,0,0.01
+kalshi_macro,KXFED-26APR-T4.00,KXFED-26APR,"Will the upper bound of the federal funds rate be above 4.00% following the Fed's Apr 29, 2026 meeting?",1777485300,1777485900,923510.63,0,0.01
+kalshi_macro,KXFED-26APR-T3.75,KXFED-26APR,"Will the upper bound of the federal funds rate be above 3.75% following the Fed's Apr 29, 2026 meeting?",1777485300,1777485900,3055286.8,0,0.01
+kalshi_macro,KXFED-26APR-T3.50,KXFED-26APR,"Will the upper bound of the federal funds rate be above 3.50% following the Fed's Apr 29, 2026 meeting?",1777485300,1777485900,124408.99,1,0.99
+kalshi_macro,KXFED-26MAR-T4.25,KXFED-26MAR,"Will the upper bound of the federal funds rate be above 4.25% following the Fed's Mar 18, 2026 meeting?",1773856500,1773857100,22014.0,0,0.01
+kalshi_macro,KXFED-26MAR-T4.00,KXFED-26MAR,"Will the upper bound of the federal funds rate be above 4.00% following the Fed's Mar 18, 2026 meeting?",1773856500,1773857100,149225.0,0,0.01
+kalshi_macro,KXFED-26MAR-T3.75,KXFED-26MAR,"Will the upper bound of the federal funds rate be above 3.75% following the Fed's Mar 18, 2026 meeting?",1773856500,1773857100,930486.0,0,0.01
+kalshi_macro,KXFED-26MAR-T3.50,KXFED-26MAR,"Will the upper bound of the federal funds rate be above 3.50% following the Fed's Mar 18, 2026 meeting?",1773856500,1773857100,125802.0,1,0.99
+kalshi_macro,KXFED-26JAN-T4.00,KXFED-26JAN,"Will the upper bound of the federal funds rate be above 4.00% following the Fed's Jan 28, 2026 meeting?",1769626500,1769627100,219801.0,0,0.01
+kalshi_macro,KXFED-26JAN-T3.75,KXFED-26JAN,"Will the upper bound of the federal funds rate be above 3.75% following the Fed's Jan 28, 2026 meeting?",1769626500,1769627100,781834.0,0,0.01
+kalshi_macro,KXFED-26JAN-T3.50,KXFED-26JAN,"Will the upper bound of the federal funds rate be above 3.50% following the Fed's Jan 28, 2026 meeting?",1769626500,1769627100,387829.0,1,0.98
+kalshi_macro,KXFED-26JAN-T2.75,KXFED-26JAN,"Will the upper bound of the federal funds rate be above 2.75% following the Fed's Jan 28, 2026 meeting?",1769626500,1769627100,9736.0,1,0.99
+kalshi_macro,FED-25DEC-T4.00,FED-25DEC,"Will the upper bound of the federal funds rate be above 4.00% following the Fed's Dec 10, 2025 meeting?",1765392900,1765393500,163654.0,0,0.01
+kalshi_macro,FED-25DEC-T3.75,FED-25DEC,"Will the upper bound of the federal funds rate be above 3.75% following the Fed's Dec 10, 2025 meeting?",1765392900,1765393500,804003.0,0,0.05
+kalshi_macro,FED-25DEC-T3.50,FED-25DEC,"Will the upper bound of the federal funds rate be above 3.50% following the Fed's Dec 10, 2025 meeting?",1765392900,1765393500,49476.0,1,0.99
+kalshi_macro,FED-25OCT-T4.25,FED-25OCT,"Will the upper bound of the federal funds rate be above 4.25% following the Fed's Oct 29, 2025 meeting?",1761760500,1761761100,195282.0,0,0.01
+kalshi_macro,FED-25OCT-T4.00,FED-25OCT,"Will the upper bound of the federal funds rate be above 4.00% following the Fed's Oct 29, 2025 meeting?",1761760500,1761761100,426779.0,0,0.02
+kalshi_macro,FED-25OCT-T3.75,FED-25OCT,"Will the upper bound of the federal funds rate be above 3.75% following the Fed's Oct 29, 2025 meeting?",1761760500,1761761100,197440.0,1,0.98
+kalshi_macro,FED-25OCT-T3.50,FED-25OCT,"Will the upper bound of the federal funds rate be above 3.50% following the Fed's Oct 29, 2025 meeting?",1761760500,1761761100,22487.0,1,0.99
+kalshi_macro,FED-25SEP-T4.50,FED-25SEP,"Will the upper bound of the federal funds rate be above 4.50% following the Fed's Sep 17, 2025 meeting?",1758131700,1758132300,389905.0,0,0.01
+kalshi_macro,FED-25SEP-T4.25,FED-25SEP,"Will the upper bound of the federal funds rate be above 4.25% following the Fed's Sep 17, 2025 meeting?",1758131700,1758132300,2182903.0,0,0.03
+kalshi_macro,FED-25SEP-T4.00,FED-25SEP,"Will the upper bound of the federal funds rate be above 4.00% following the Fed's Sep 17, 2025 meeting?",1758131700,1758132300,983052.0,1,0.97
+kalshi_macro,FED-25JUL-T5.00,FED-25JUL,"Will the upper bound of the federal funds rate be above 5.00% following the Fed's Jul 30, 2025 meeting?",1753898100,1753898700,6635.0,0,0.01
+kalshi_macro,FED-25JUL-T4.75,FED-25JUL,"Will the upper bound of the federal funds rate be above 4.75% following the Fed's Jul 30, 2025 meeting?",1753898100,1753898700,27004.0,0,0.01
+kalshi_macro,FED-25JUL-T4.50,FED-25JUL,"Will the upper bound of the federal funds rate be above 4.50% following the Fed's Jul 30, 2025 meeting?",1753898100,1753898700,173893.0,0,0.01
+kalshi_macro,FED-25JUL-T4.25,FED-25JUL,"Will the upper bound of the federal funds rate be above 4.25% following the Fed's Jul 30, 2025 meeting?",1753898100,1753898700,1283855.0,1,0.96
+kalshi_macro,FED-25JUL-T4.00,FED-25JUL,"Will the upper bound of the federal funds rate be above 4.00% following the Fed's Jul 30, 2025 meeting?",1753898100,1753898700,155789.0,1,0.99
+kalshi_macro,FED-25JUL-T3.25,FED-25JUL,"Will the upper bound of the federal funds rate be above 3.25% following the Fed's Jul 30, 2025 meeting?",1753898100,1753898700,13956.0,1,0.99
+kalshi_macro,FED-25JUL-T3.00,FED-25JUL,"Will the upper bound of the federal funds rate be above 3.00% following the Fed's Jul 30, 2025 meeting?",1753898100,1753898700,17883.0,1,0.99
+kalshi_macro,FED-25JUL-T2.75,FED-25JUL,"Will the upper bound of the federal funds rate be above 2.75% following the Fed's Jul 30, 2025 meeting?",1753898100,1753898700,85746.0,1,0.99
+kalshi_macro,FED-25JUN-T4.75,FED-25JUN,"Will the upper bound of the federal funds rate be above 4.75% following the Fed's Jun 18, 2025 meeting?",1750269300,1750269900,24489.0,0,0.01
+kalshi_macro,FED-25JUN-T4.50,FED-25JUN,"Will the upper bound of the federal funds rate be above 4.50% following the Fed's Jun 18, 2025 meeting?",1750269300,1750269900,457475.0,0,0.01
+kalshi_macro,FED-25JUN-T4.25,FED-25JUN,"Will the upper bound of the federal funds rate be above 4.25% following the Fed's Jun 18, 2025 meeting?",1750269300,1750269900,747523.0,1,0.98
+kalshi_macro,FED-25JUN-T4.00,FED-25JUN,"Will the upper bound of the federal funds rate be above 4.00% following the Fed's Jun 18, 2025 meeting?",1750269300,1750269900,199707.0,1,0.99
+kalshi_macro,FED-25JUN-T2.75,FED-25JUN,"Will the upper bound of the federal funds rate be above 2.75% following the Fed's Jun 18, 2025 meeting?",1750269300,1750269900,58724.0,1,0.99
+kalshi_macro,FED-25MAY-T4.50,FED-25MAY,"Will the upper bound of the federal funds rate be above 4.50% following the Fed's May 7, 2025 meeting?",1746640500,1746641100,188717.0,0,0.01
+kalshi_macro,FED-25MAY-T4.25,FED-25MAY,"Will the upper bound of the federal funds rate be above 4.25% following the Fed's May 7, 2025 meeting?",1746640500,1746641100,3745708.0,1,0.98
+kalshi_macro,FED-25MAY-T4.00,FED-25MAY,"Will the upper bound of the federal funds rate be above 4.00% following the Fed's May 7, 2025 meeting?",1746640500,1746641100,2691205.0,1,0.99
+kalshi_macro,FED-25JAN-T4.25,FED-25JAN,Will the upper bound of the federal funds rate be above 4.25% following the Fed's January meeting?,1738176900,1738177500,168906.0,1,0.99
+kalshi_macro,FED-24NOV-T4.75,FED-24NOV,Will the upper bound of the federal funds rate be above 4.75% following the Fed's November meeting?,1731005700,1731006300,242336.0,0,0.06
+kalshi_macro,FED-24SEP-T5.00,FED-24SEP,Will the upper bound of the federal funds rate be above 5.00% following the Fed's September meeting?,1726682100,1726682700,1175151.0,0,0.48
+kalshi_macro,FED-24SEP-T4.75,FED-24SEP,Will the upper bound of the federal funds rate be above 4.75% following the Fed's September meeting?,1726682100,1726682700,513578.0,1,0.99
+kalshi_macro,FED-24JUL-T5.25,FED-24JUL,Will the upper bound of the federal funds rate be above 5.25% following the Fed's July meeting?,1722448500,1722449100,1160274.0,1,0.98
+kalshi_macro,FED-24JUN-T5.50,FED-24JUN,Will the upper bound of the federal funds rate be above 5.50% following the Fed's June meeting?,1718214900,1718215500,269938.0,0,0.01
+kalshi_macro,FED-24JUN-T5.25,FED-24JUN,Will the upper bound of the federal funds rate be above 5.25% following the Fed's June meeting?,1718214900,1718215500,1349824.0,1,0.99
+kalshi_macro,FED-24MAY-T5.25,FED-24MAY,Will the upper bound of the federal funds rate be above 5.25% following the Fed's May meeting?,1714586100,1714586700,705302.0,1,0.99
+kalshi_macro,FED-24JAN-T5.50,FED-24JAN,Will the upper bound of the federal funds rate be above 5.50% following the Fed's January meeting?,1706727300,1706727900,102763.0,0,0.01
+kalshi_macro,FED-23NOV-T5.50,FED-23NOV,Will the upper bound of the federal funds rate be above 5.50% following the Fed's November meeting?,1698861300,1698861900,442959.0,0,0.01
+kalshi_macro,FED-23SEP-T5.50,FED-23SEP,Will the upper bound of the federal funds rate be above 5.50% following the Fed's September meeting?,1695232500,1695233100,453273.0,0,0.01
+kalshi_macro,FED-23JUL-T5.25,FED-23JUL,Will the upper bound of the federal funds rate be above 5.25% following the Fed's July meeting?,1690394100,1690394700,426964.0,1,0.99
+kalshi_macro,FED-23JUN-T5.50,FED-23JUN,Will the upper bound of the federal funds rate be above 5.50% following the Fed's June meeting?,1686765300,1687370700,161171.0,0,0.01
+kalshi_macro,FED-23JUN-T5.25,FED-23JUN,Will the upper bound of the federal funds rate be above 5.25% following the Fed's June meeting?,1686765300,1687370700,753648.0,0,0.05
+kalshi_macro,FED-23MAY-T5.25,FED-23MAY,Will the upper bound of the federal funds rate be above 5.25% following the Fed's May meeting?,1683136500,1683122400,338556.0,0,0.01
+kalshi_macro,FED-23MAY-T5.00,FED-23MAY,Will the upper bound of the federal funds rate be above 5.00% following the Fed's May meeting?,1683136500,1683122400,834466.0,1,0.92
+kalshi_macro,FED-23MAY-T4.75,FED-23MAY,Will the upper bound of the federal funds rate be above 4.75% following the Fed's May meeting?,1683136500,1683122400,131867.0,1,0.99
+kalshi_macro,FED-23MAR-T5.00,FED-23MAR,Will the upper bound of the federal funds rate be above 5.00% following the Fed's March meeting?,1679507700,1679493600,602997.0,0,0.02
+kalshi_macro,FED-23MAR-T4.75,FED-23MAR,Will the upper bound of the federal funds rate be above 4.75% following the Fed's March meeting?,1679507700,1679493600,676077.0,1,0.83
+kalshi_macro,FED-23MAR-T4.50,FED-23MAR,Will the upper bound of the federal funds rate be above 4.50% following the Fed's March meeting?,1679507700,1679493600,44720.0,1,0.99
+kalshi_macro,FED-22DEC-T4.50,FED-22DEC,Will the federal funds rate be above 4.50% following the Fed's December meeting?,1671044100,1671649500,377423.0,0,0.02
+kalshi_macro,FED-23FEB-T4.75,FED-23FEB,Will the upper bound of the federal funds rate be above 4.75% following the Fed's February meeting?,1675277700,1675263600,293030.0,0,0.03
+kalshi_macro,FED-23FEB-T4.50,FED-23FEB,Will the upper bound of the federal funds rate be above 4.50% following the Fed's February meeting?,1675277700,1675263600,59977.0,1,0.98
+kalshi_macro,FED-22NOV-T4.00,FED-22NOV,Will the federal funds rate be above 4.00% following the Fed's November meeting?,1667411700,1668020700,152397.0,0,0.02
+kalshi_macro,FED-22SEP-T3.50,FED-22SEP,Will the federal funds rate be above 3.50% following the Fed's September meeting?,1663782900,1664287200,49675.0,0,0.01
+kalshi_macro,FED-22DEC-T4.25,FED-22DEC,Will the federal funds rate be above 4.25% following the Fed's December meeting?,1671044100,1671649500,201391.0,1,0.98
+kalshi_macro,FED-22NOV-T3.75,FED-22NOV,Will the federal funds rate be above 3.75% following the Fed's November meeting?,1667411700,1668020700,265418.0,1,0.97
+kalshi_macro,FED-22SEP-T3.25,FED-22SEP,Will the federal funds rate be above 3.25% following the Fed's September meeting?,1663782900,1664287200,437116.0,0,0.09
+kalshi_macro,FED-22SEP-T3.00,FED-22SEP,Will the federal funds rate be above 3.00% following the Fed's September meeting?,1663782900,1664287200,512904.0,1,0.99
+kalshi_macro,FED-22JULY-T2.50,FED-22JUL,Will the federal funds rate be above 2.50% following the Fed's July meeting?,1658944500,1658930400,333111.0,0,0.1
+kalshi_macro,FED-22JULY-T2.25,FED-22JUL,Will the federal funds rate be above 2.25% following the Fed's July meeting?,1658944500,1658930400,195114.0,1,0.98
+kalshi_macro,FED-22JUL-T2.00,FED-22JUL,Will the federal funds rate be above 2.00% following the Fed's July meeting?,1658944502,1658930400,69729.0,1,0.99
+kalshi_macro,FED-22JUN-T1.75,FED-22JUN,Will the federal funds rate be above 1.75% following the Fed's June meeting?,1655315714,1655921122,94942.0,0,0.04
+kalshi_macro,FED-22JUN-T1.50,FED-22JUN,Will the federal funds rate be above 1.50% following the Fed's June meeting?,1655315745,1655921122,267422.0,1,0.81
+kalshi_macro,FED-22MAR-T0.75,FED-22MAR,Will the **federal funds rate** be above 0.75% following the Fed's March meeting?,1647453300,1648058700,15328.0,0,0.02
+kalshi_macro,FED-22JUN-T1.25,FED-22JUN,Will the **federal funds rate** be above 1.25% following the Fed's June meeting?,1655315700,1655921100,84201.0,1,0.98
+kalshi_macro,FED-22JUL-T0.5,FED-22JUL,Will the **federal funds rate** be above 0.5% following the Fed's July meeting?,1658944500,1658930400,5214.0,1,0.99
+kalshi_macro,FED-22MAY-T0.75,FED-22MAY,Will the **federal funds rate** be above 0.75% following the Fed's May meeting?,1651686900,1652292300,255319.0,1,0.94
+kalshi_macro,FED-22MAR-T0.5,FED-22MAR,Will the **federal funds rate** be above 0.5% following the Fed's March meeting?,1647453300,1648058700,339524.0,0,0.08
+kalshi_macro,FED-22DEC-T0.75,FED-22DEC,Will the federal funds rate be above 0.75% following the Fed's December meeting?,1671044100,1671649500,16931.0,1,0.99
+kalshi_macro,FED-22MAR-T0.25,FED-22MAR,Will the federal funds rate be above 0.25% following the Fed's March meeting?,1647453300,1648058700,254128.0,1,0.96
+kalshi_macro,FED-22JAN-T0.25,FED-22JAN,Will the federal funds rate be above 0.25% following the Fed's January meeting?,1643223300,1643295600,14233.0,0,0.05
+kalshi_macro,KXGDP-26JAN30-T4.5,KXGDP-26JAN30,Will **real GDP** increase by more than 4.5% in Q4 2025?,1771594140,1769785200,97168.0,0,0.07
+kalshi_macro,KXGDP-26JAN30-T4,KXGDP-26JAN30,Will **real GDP** increase by more than 4% in Q4 2025?,1771594140,1769785200,210130.0,0,0.22
+kalshi_macro,KXGDP-26JAN30-T1.5,KXGDP-26JAN30,Will **real GDP** increase by more than 1.5% in Q4 2025?,1771594140,1769785200,335753.0,0,0.95
+kalshi_macro,KXGDP-26JUL30-T2.5,KXGDP-26JUL30,Will **real GDP** increase by more than 2.5% in Q2 2026?,1785414540,1785420000,73282.53,0,0.08
+kalshi_macro,KXGDP-26JUL30-T2.0,KXGDP-26JUL30,Will **real GDP** increase by more than 2.0% in Q2 2026?,1785414540,1785420000,64523.29,0,0.32
+kalshi_macro,KXGDP-26JUL30-T1.5,KXGDP-26JUL30,Will **real GDP** increase by more than 1.5% in Q2 2026?,1785414540,1785420000,53781.36,0,0.77
+kalshi_macro,KXGDP-26JUL30-T1.0,KXGDP-26JUL30,Will **real GDP** increase by more than 1.0% in Q2 2026?,1785414540,1785420000,51349.48,1,0.88
+kalshi_macro,KXGDP-26APR30-T4.0,KXGDP-26APR30,Will **real GDP** increase by more than 4.0% in Q1 2026?,1777552140,1777557600,69310.99,0,0.04
+kalshi_macro,KXGDP-26APR30-T3.5,KXGDP-26APR30,Will **real GDP** increase by more than 3.5% in Q1 2026?,1777552140,1777557600,78413.43,0,0.079
+kalshi_macro,KXGDP-26APR30-T3.0,KXGDP-26APR30,Will **real GDP** increase by more than 3.0% in Q1 2026?,1777552140,1777557600,143378.68,0,0.207
+kalshi_macro,KXGDP-26APR30-T2.5,KXGDP-26APR30,Will **real GDP** increase by more than 2.5% in Q1 2026?,1777552140,1777557600,144877.09,0,0.437
+kalshi_macro,KXGDP-26APR30-T2.0,KXGDP-26APR30,Will **real GDP** increase by more than 2.0% in Q1 2026?,1777552140,1777557600,205323.76,0,0.76
+kalshi_macro,KXGDP-26APR30-T1.5,KXGDP-26APR30,Will **real GDP** increase by more than 1.5% in Q1 2026?,1777552140,1777557600,124230.98,1,0.911
+kalshi_macro,KXGDP-26APR30-T1.0,KXGDP-26APR30,Will **real GDP** increase by more than 1.0% in Q1 2026?,1777552140,1777557600,166383.02,1,0.95
+kalshi_macro,KXGDP-26JAN30-T3.5,KXGDP-26JAN30,Will **real GDP** increase by more than 3.5% in Q4 2025?,1771594140,1769785200,592699.0,0,0.45
+kalshi_macro,KXGDP-26JAN30-T3.0,KXGDP-26JAN30,Will **real GDP** increase by more than 3.0% in Q4 2025?,1771594140,1769785200,519578.0,0,0.62
+kalshi_macro,KXGDP-26JAN30-T2.5,KXGDP-26JAN30,Will **real GDP** increase by more than 2.5% in Q4 2025?,1771594140,1769785200,464754.0,0,0.78
+kalshi_macro,KXGDP-26JAN30-T2.0,KXGDP-26JAN30,Will **real GDP** increase by more than 2.0% in Q4 2025?,1771594140,1769785200,387881.0,0,0.92
+kalshi_macro,KXGDP-25OCT30-T4.0,KXGDP-25OCT30,Will **real GDP** increase by more than 4.0% in Q3 2025?,1761827340,1761832800,110639.0,0,0.21
+kalshi_macro,KXGDP-25OCT30-T3.5,KXGDP-25OCT30,Will **real GDP** increase by more than 3.5% in Q3 2025?,1761827340,1761832800,190048.0,1,0.48
+kalshi_macro,KXGDP-25OCT30-T3.0,KXGDP-25OCT30,Will **real GDP** increase by more than 3.0% in Q3 2025?,1761827340,1761832800,334914.0,1,0.81
+kalshi_macro,KXGDP-25OCT30-T0.5,KXGDP-25OCT30,Will **real GDP** increase by more than 0.5% in Q3 2025?,1761827340,1761832800,103479.0,1,0.99
+kalshi_macro,KXGDP-25JUL30-T3.0,KXGDP-25JUL30,Will **real GDP** increase by more than 3.0% in Q2 2025?,1753878300,1753884000,457424.0,0,0.16
+kalshi_macro,KXGDP-25JUL30-T1.5,KXGDP-25JUL30,Will **real GDP** increase by more than 1.5% in Q2 2025?,1753878300,1753884000,259143.0,1,0.92
+kalshi_macro,KXGDP-25APR30-T-1.5,KXGDP-25APR30,Will **real GDP** increase by more than -1.5% in Q1 2025?,1746015900,1746021600,390218.0,1,0.91
+kalshi_macro,KXGDP-25APR30-T-3.0,KXGDP-25APR30,Will **real GDP** increase by more than -3.0% in Q1 2025?,1746015900,1746021600,176590.0,1,0.99
+kalshi_macro,KXGDP-25APR30-T0.0,KXGDP-25APR30,Will **real GDP** increase by more than 0.0% in Q1 2025?,1746015900,1746021600,745945.0,0,0.72
+kalshi_macro,GDP-24JAN26-T1.6,GDP-24JAN26,Will **real GDP** increase by more than 1.6% in 2023 Q4?,1706194879,1706281200,3348.0,1,0.88
+kalshi_macro,GDP-21DEC31-T6.0,GDP-21DEC31,Will real GDP increase by more than 6% in Q4 2021?,1643241600,1635430500,10381.0,1,0.27
+kalshi_macro,GDP-21DEC31-T5.0,GDP-21DEC31,Will real GDP increase by more than 5.0% in Q4 2021?,1643241600,1635430500,38501.0,1,0.76
+kalshi_macro,GDP-21SEP30-T6.0,GDP-21SEP30,Will real GDP increase by more than 6% in Q3?,1635375600,1628209020,18815.0,0,0.07
+kalshi_macro,GDP-21JUN30-T6.0,GDP-21JUN30,Will real GDP increase by more than 6%?,1627513200,1625061600,7271.0,1,0.89
+kalshi_macro,KXPAYROLLS-26AUG-T200000,KXPAYROLLS-26AUG,Will above 200000 jobs be added in August 2026?,1788524940,1788530400,8123.92,0,0.05
+kalshi_macro,KXPAYROLLS-26AUG-T175000,KXPAYROLLS-26AUG,Will above 175000 jobs be added in August 2026?,1788524940,1788530400,2853.2,0,0.05
+kalshi_macro,KXPAYROLLS-26AUG-T150000,KXPAYROLLS-26AUG,Will above 150000 jobs be added in August 2026?,1788524940,1788530400,13886.84,1,0.07
+kalshi_macro,KXPAYROLLS-26AUG-T-100000,KXPAYROLLS-26AUG,Will above -100000 jobs be added in August 2026?,1788524940,1788530400,19779.48,1,0.96
+kalshi_macro,KXPAYROLLS-26AUG-T-75000,KXPAYROLLS-26AUG,Will above -75000 jobs be added in August 2026?,1788524940,1788530400,1805.2,1,0.93
+kalshi_macro,KXPAYROLLS-26AUG-T-50000,KXPAYROLLS-26AUG,Will above -50000 jobs be added in August 2026?,1788524940,1788530400,13001.86,1,0.88
+kalshi_macro,KXPAYROLLS-26JUN-T175000,KXPAYROLLS-26JUN,Will above 175000 jobs be added in June 2026?,1782995340,1783000800,28134.43,0,0.24
+kalshi_macro,KXPAYROLLS-26JUN-T150000,KXPAYROLLS-26JUN,Will above 150000 jobs be added in June 2026?,1782995340,1783000800,34945.97,0,0.34
+kalshi_macro,KXPAYROLLS-26MAY-T150000,KXPAYROLLS-26MAY,Will above 150000 jobs be added in May 2026?,1780662540,1780668000,31008.71,1,0.17
+kalshi_macro,KXPAYROLLS-26MAY-T110000,KXPAYROLLS-26MAY,Will above 110000 jobs be added in May 2026?,1780662540,1780668000,67735.46,1,0.43
+kalshi_macro,KXPAYROLLS-26MAY-T-50000,KXPAYROLLS-26MAY,Will above -50000 jobs be added in May 2026?,1780662540,1780668000,37133.42,1,0.96
+kalshi_macro,KXPAYROLLS-26APR-T-100000,KXPAYROLLS-26APR,Will above -100000 jobs be added in April 2026?,1778243340,1778248800,29455.55,1,0.97
+kalshi_macro,KXPAYROLLS-26APR-T-75000,KXPAYROLLS-26APR,Will above -75000 jobs be added in April 2026?,1778243340,1778248800,10955.77,1,0.94
+kalshi_macro,KXPAYROLLS-26APR-T-50000,KXPAYROLLS-26APR,Will above -50000 jobs be added in April 2026?,1778243340,1778248800,27684.26,1,0.9
+kalshi_macro,KXPAYROLLS-26APR-T200000,KXPAYROLLS-26APR,Will above 200000 jobs be added in April 2026?,1778243340,1778248800,22448.53,0,0.04
+kalshi_macro,KXPAYROLLS-26APR-T150000,KXPAYROLLS-26APR,Will above 150000 jobs be added in April 2026?,1778243340,1778248800,18696.89,0,0.12
+kalshi_macro,KXPAYROLLS-26MAR-T-100000,KXPAYROLLS-26MAR,Will above -100000 jobs be added in March 2026?,1775219340,1775224800,89495.0,1,0.96
+kalshi_macro,KXPAYROLLS-26SEP-T90000,KXPAYROLLS-26SEP,Will above 90000 jobs be added in September 2026?,1790944140,1790949600,46273.78,0,0.56
+kalshi_macro,KXPAYROLLS-26SEP-T70000,KXPAYROLLS-26SEP,Will above 70000 jobs be added in September 2026?,1790944140,1790949600,40832.94,0,0.68
+kalshi_macro,KXPAYROLLS-26SEP-T40000,KXPAYROLLS-26SEP,Will above 40000 jobs be added in September 2026?,1790944140,1790949600,28024.5,0,0.78
+kalshi_macro,KXPAYROLLS-26SEP-T30000,KXPAYROLLS-26SEP,Will above 30000 jobs be added in September 2026?,1790944140,1790949600,45503.72,0,0.76
+kalshi_macro,KXPAYROLLS-26SEP-T-25000,KXPAYROLLS-26SEP,Will above -25000 jobs be added in September 2026?,1790944140,1790949600,12538.77,1,0.96
+kalshi_macro,KXPAYROLLS-26SEP-T20000,KXPAYROLLS-26SEP,Will above 20000 jobs be added in September 2026?,1790944140,1790949600,12575.43,1,0.82
+kalshi_macro,KXPAYROLLS-26SEP-T125000,KXPAYROLLS-26SEP,Will above 125000 jobs be added in September 2026?,1790944140,1790949600,41309.52,0,0.33
+kalshi_macro,KXPAYROLLS-26SEP-T100000,KXPAYROLLS-26SEP,Will above 100000 jobs be added in September 2026?,1790944140,1790949600,61986.34,0,0.46
+kalshi_macro,KXPAYROLLS-26SEP-T10000,KXPAYROLLS-26SEP,Will above 10000 jobs be added in September 2026?,1790944140,1790949600,19879.87,1,0.79
+kalshi_macro,KXPAYROLLS-26SEP-T0,KXPAYROLLS-26SEP,Will above 0 jobs be added in September 2026?,1790944140,1790949600,47939.74,1,0.89
+kalshi_macro,KXPAYROLLS-26AUG-T80000,KXPAYROLLS-26AUG,Will above 80000 jobs be added in August 2026?,1788524940,1788530400,15690.87,1,0.21
+kalshi_macro,KXPAYROLLS-26AUG-T50000,KXPAYROLLS-26AUG,Will above 50000 jobs be added in August 2026?,1788524940,1788530400,27429.52,1,0.43
+kalshi_macro,KXPAYROLLS-26AUG-T40000,KXPAYROLLS-26AUG,Will above 40000 jobs be added in August 2026?,1788524940,1788530400,18039.56,1,0.51
+kalshi_macro,KXPAYROLLS-26AUG-T30000,KXPAYROLLS-26AUG,Will above 30000 jobs be added in August 2026?,1788524940,1788530400,27607.05,1,0.54
+kalshi_macro,KXPAYROLLS-26AUG-T20000,KXPAYROLLS-26AUG,Will above 20000 jobs be added in August 2026?,1788524940,1788530400,31095.96,1,0.62
+kalshi_macro,KXPAYROLLS-26AUG-T125000,KXPAYROLLS-26AUG,Will above 125000 jobs be added in August 2026?,1788524940,1788530400,34175.65,1,0.12
+kalshi_macro,KXPAYROLLS-26AUG-T100000,KXPAYROLLS-26AUG,Will above 100000 jobs be added in August 2026?,1788524940,1788530400,41136.34,1,0.13
+kalshi_macro,KXPAYROLLS-26JUL-T90000,KXPAYROLLS-26JUL,Will above 90000 jobs be added in July 2026?,1786105740,1786111200,12134.21,0,0.35
+kalshi_macro,KXPAYROLLS-26JUL-T70000,KXPAYROLLS-26JUL,Will above 70000 jobs be added in July 2026?,1786105740,1786111200,38169.52,0,0.53
+kalshi_macro,KXPAYROLLS-26JUL-T60000,KXPAYROLLS-26JUL,Will above 60000 jobs be added in July 2026?,1786105740,1786111200,48446.56,0,0.6
+kalshi_macro,KXPAYROLLS-26JUL-T50000,KXPAYROLLS-26JUL,Will above 50000 jobs be added in July 2026?,1786105740,1786111200,67638.7,0,0.71
+kalshi_macro,KXPAYROLLS-26JUL-T40000,KXPAYROLLS-26JUL,Will above 40000 jobs be added in July 2026?,1786105740,1786111200,61284.29,0,0.78
+kalshi_macro,KXPAYROLLS-26JUL-T30000,KXPAYROLLS-26JUL,Will above 30000 jobs be added in July 2026?,1786105740,1786111200,105490.22,0,0.83
+kalshi_macro,KXPAYROLLS-26JUL-T-25000,KXPAYROLLS-26JUL,Will above -25000 jobs be added in July 2026?,1786105740,1786111200,49815.28,1,0.96
+kalshi_macro,KXPAYROLLS-26JUL-T20000,KXPAYROLLS-26JUL,Will above 20000 jobs be added in July 2026?,1786105740,1786111200,20687.25,0,0.87
+kalshi_macro,KXPAYROLLS-26JUL-T125000,KXPAYROLLS-26JUL,Will above 125000 jobs be added in July 2026?,1786105740,1786111200,69812.65,0,0.22
+kalshi_macro,KXPAYROLLS-26JUL-T100000,KXPAYROLLS-26JUL,Will above 100000 jobs be added in July 2026?,1786105740,1786111200,46357.52,0,0.31
+kalshi_macro,KXPAYROLLS-26JUL-T10000,KXPAYROLLS-26JUL,Will above 10000 jobs be added in July 2026?,1786105740,1786111200,27980.4,0,0.89
+kalshi_macro,KXPAYROLLS-26JUL-T0,KXPAYROLLS-26JUL,Will above 0 jobs be added in July 2026?,1786105740,1786111200,16368.49,0,0.93
+kalshi_macro,KXPAYROLLS-26JUN-T90000,KXPAYROLLS-26JUN,Will above 90000 jobs be added in June 2026?,1782995340,1783000800,51342.87,0,0.71
+kalshi_macro,KXPAYROLLS-26JUN-T80000,KXPAYROLLS-26JUN,Will above 80000 jobs be added in June 2026?,1782995340,1783000800,44884.33,0,0.78
+kalshi_macro,KXPAYROLLS-26JUN-T70000,KXPAYROLLS-26JUN,Will above 70000 jobs be added in June 2026?,1782995340,1783000800,52942.42,0,0.78
+kalshi_macro,KXPAYROLLS-26JUN-T60000,KXPAYROLLS-26JUN,Will above 60000 jobs be added in June 2026?,1782995340,1783000800,24216.32,0,0.93
+kalshi_macro,KXPAYROLLS-26JUN-T40000,KXPAYROLLS-26JUN,Will above 40000 jobs be added in June 2026?,1782995340,1783000800,18981.29,1,0.85
+kalshi_macro,KXPAYROLLS-26JUN-T30000,KXPAYROLLS-26JUN,Will above 30000 jobs be added in June 2026?,1782995340,1783000800,33484.4,1,0.85
+kalshi_macro,KXPAYROLLS-26JUN-T-25000,KXPAYROLLS-26JUN,Will above -25000 jobs be added in June 2026?,1782995340,1783000800,30756.07,1,0.95
+kalshi_macro,KXPAYROLLS-26JUN-T125000,KXPAYROLLS-26JUN,Will above 125000 jobs be added in June 2026?,1782995340,1783000800,93358.35,0,0.5
+kalshi_macro,KXPAYROLLS-26JUN-T100000,KXPAYROLLS-26JUN,Will above 100000 jobs be added in June 2026?,1782995340,1783000800,76676.08,0,0.69
+kalshi_macro,KXPAYROLLS-26JUN-T10000,KXPAYROLLS-26JUN,Will above 10000 jobs be added in June 2026?,1782995340,1783000800,23082.87,1,0.91
+kalshi_macro,KXPAYROLLS-26MAY-T90000,KXPAYROLLS-26MAY,Will above 90000 jobs be added in May 2026?,1780662540,1780668000,46456.83,1,0.58
+kalshi_macro,KXPAYROLLS-26MAY-T80000,KXPAYROLLS-26MAY,Will above 80000 jobs be added in May 2026?,1780662540,1780668000,51009.15,1,0.61
+kalshi_macro,KXPAYROLLS-26MAY-T70000,KXPAYROLLS-26MAY,Will above 70000 jobs be added in May 2026?,1780662540,1780668000,45255.33,1,0.63
+kalshi_macro,KXPAYROLLS-26MAY-T50000,KXPAYROLLS-26MAY,Will above 50000 jobs be added in May 2026?,1780662540,1780668000,44758.16,1,0.72
+kalshi_macro,KXPAYROLLS-26MAY-T40000,KXPAYROLLS-26MAY,Will above 40000 jobs be added in May 2026?,1780662540,1780668000,41201.51,1,0.75
+kalshi_macro,KXPAYROLLS-26MAY-T-25000,KXPAYROLLS-26MAY,Will above -25000 jobs be added in May 2026?,1780662540,1780668000,21230.59,1,0.93
+kalshi_macro,KXPAYROLLS-26MAY-T20000,KXPAYROLLS-26MAY,Will above 20000 jobs be added in May 2026?,1780662540,1780668000,40201.02,1,0.83
+kalshi_macro,KXPAYROLLS-26MAY-T125000,KXPAYROLLS-26MAY,Will above 125000 jobs be added in May 2026?,1780662540,1780668000,30854.27,1,0.33
+kalshi_macro,KXPAYROLLS-26MAY-T100000,KXPAYROLLS-26MAY,Will above 100000 jobs be added in May 2026?,1780662540,1780668000,64332.0,1,0.48
+kalshi_macro,KXPAYROLLS-26MAY-T0,KXPAYROLLS-26MAY,Will above 0 jobs be added in May 2026?,1780662540,1780668000,37960.3,1,0.87
+kalshi_macro,KXPAYROLLS-26APR-T80000,KXPAYROLLS-26APR,Will above 80000 jobs be added in April 2026?,1778243340,1778248800,19624.34,1,0.41
+kalshi_macro,KXPAYROLLS-26APR-T70000,KXPAYROLLS-26APR,Will above 70000 jobs be added in April 2026?,1778243340,1778248800,39844.19,1,0.5
+kalshi_macro,KXPAYROLLS-26APR-T60000,KXPAYROLLS-26APR,Will above 60000 jobs be added in April 2026?,1778243340,1778248800,34902.26,1,0.57
+kalshi_macro,KXPAYROLLS-26APR-T50000,KXPAYROLLS-26APR,Will above 50000 jobs be added in April 2026?,1778243340,1778248800,22451.13,1,0.61
+kalshi_macro,KXPAYROLLS-26APR-T40000,KXPAYROLLS-26APR,Will above 40000 jobs be added in April 2026?,1778243340,1778248800,32252.49,1,0.64
+kalshi_macro,KXPAYROLLS-26APR-T30000,KXPAYROLLS-26APR,Will above 30000 jobs be added in April 2026?,1778243340,1778248800,17285.81,1,0.71
+kalshi_macro,KXPAYROLLS-26APR-T-25000,KXPAYROLLS-26APR,Will above -25000 jobs be added in April 2026?,1778243340,1778248800,22252.82,1,0.85
+kalshi_macro,KXPAYROLLS-26APR-T100000,KXPAYROLLS-26APR,Will above 100000 jobs be added in April 2026?,1778243340,1778248800,24091.39,1,0.34
+kalshi_macro,KXPAYROLLS-26MAR-T70000,KXPAYROLLS-26MAR,Will above 70000 jobs be added in March 2026?,1775219340,1775224800,40983.0,1,0.52
+kalshi_macro,KXPAYROLLS-26MAR-T40000,KXPAYROLLS-26MAR,Will above 40000 jobs be added in March 2026?,1775219340,1775224800,67626.0,1,0.66
+kalshi_macro,KXPAYROLLS-26MAR-T30000,KXPAYROLLS-26MAR,Will above 30000 jobs be added in March 2026?,1775219340,1775224800,69632.0,1,0.69
+kalshi_macro,KXPAYROLLS-26MAR-T-25000,KXPAYROLLS-26MAR,Will above -25000 jobs be added in March 2026?,1775219340,1775224800,89535.0,1,0.83
+kalshi_macro,KXPAYROLLS-26MAR-T20000,KXPAYROLLS-26MAR,Will above 20000 jobs be added in March 2026?,1775219340,1775224800,53116.0,1,0.72
+kalshi_macro,KXPAYROLLS-26MAR-T125000,KXPAYROLLS-26MAR,Will above 125000 jobs be added in March 2026?,1775219340,1775224800,47323.0,1,0.14
+kalshi_macro,KXPAYROLLS-26MAR-T100000,KXPAYROLLS-26MAR,Will above 100000 jobs be added in March 2026?,1775219340,1775224800,57105.0,1,0.26
+kalshi_macro,KXPAYROLLS-26MAR-T10000,KXPAYROLLS-26MAR,Will above 10000 jobs be added in March 2026?,1775219340,1775224800,70939.0,1,0.74
+kalshi_macro,KXPAYROLLS-26MAR-T0,KXPAYROLLS-26MAR,Will above 0 jobs be added in March 2026?,1775219340,1775224800,93478.0,1,0.77
+kalshi_macro,KXPAYROLLS-26FEB-T80000,KXPAYROLLS-26FEB,Will above 80000 jobs be added in February 2026?,1772803740,1772809200,41179.0,0,0.27
+kalshi_macro,KXPAYROLLS-26FEB-T70000,KXPAYROLLS-26FEB,Will above 70000 jobs be added in February 2026?,1772803740,1772809200,81879.0,0,0.34
+kalshi_macro,KXPAYROLLS-26FEB-T60000,KXPAYROLLS-26FEB,Will above 60000 jobs be added in February 2026?,1772803740,1772809200,64389.0,0,0.5
+kalshi_macro,KXPAYROLLS-26FEB-T50000,KXPAYROLLS-26FEB,Will above 50000 jobs be added in February 2026?,1772803740,1772809200,92144.0,0,0.52
+kalshi_macro,KXPAYROLLS-26FEB-T40000,KXPAYROLLS-26FEB,Will above 40000 jobs be added in February 2026?,1772803740,1772809200,50609.0,0,0.64
+kalshi_macro,KXPAYROLLS-26FEB-T-25000,KXPAYROLLS-26FEB,Will above -25000 jobs be added in February 2026?,1772803740,1772809200,83170.0,0,0.95
+kalshi_macro,KXPAYROLLS-26FEB-T20000,KXPAYROLLS-26FEB,Will above 20000 jobs be added in February 2026?,1772803740,1772809200,50663.0,0,0.74
+kalshi_macro,KXPAYROLLS-26FEB-T100000,KXPAYROLLS-26FEB,Will above 100000 jobs be added in February 2026?,1772803740,1772809200,61597.0,0,0.18
+kalshi_macro,KXPAYROLLS-26FEB-T10000,KXPAYROLLS-26FEB,Will above 10000 jobs be added in February 2026?,1772803740,1772809200,33250.0,0,0.79
+kalshi_macro,KXPAYROLLS-26FEB-T0,KXPAYROLLS-26FEB,Will above 0 jobs be added in February 2026?,1772803740,1772809200,78365.0,0,0.89
+kalshi_macro,KXPAYROLLS-26JAN-T90000,KXPAYROLLS-26JAN,Will above 90000 jobs be added in January 2026?,1770822000,1770390000,86613.0,1,0.26
+kalshi_macro,KXPAYROLLS-26JAN-T80000,KXPAYROLLS-26JAN,Will above 80000 jobs be added in January 2026?,1770822000,1770390000,28233.0,1,0.27
+kalshi_macro,KXPAYROLLS-26JAN-T70000,KXPAYROLLS-26JAN,Will above 70000 jobs be added in January 2026?,1770822000,1770390000,55660.0,1,0.36
+kalshi_macro,KXPAYROLLS-26JAN-T60000,KXPAYROLLS-26JAN,Will above 60000 jobs be added in January 2026?,1770822000,1770390000,49728.0,1,0.46
+kalshi_macro,KXPAYROLLS-26JAN-T50000,KXPAYROLLS-26JAN,Will above 50000 jobs be added in January 2026?,1770822000,1770390000,78406.0,1,0.55
+kalshi_macro,KXPAYROLLS-26JAN-T40000,KXPAYROLLS-26JAN,Will above 40000 jobs be added in January 2026?,1770822000,1770390000,65712.0,1,0.6
+kalshi_macro,KXPAYROLLS-26JAN-T30000,KXPAYROLLS-26JAN,Will above 30000 jobs be added in January 2026?,1770822000,1770390000,43618.0,1,0.71
+kalshi_macro,KXPAYROLLS-26JAN-T-25000,KXPAYROLLS-26JAN,Will above -25000 jobs be added in January 2026?,1770822000,1770390000,80572.0,1,0.92
+kalshi_macro,KXPAYROLLS-26JAN-T20000,KXPAYROLLS-26JAN,Will above 20000 jobs be added in January 2026?,1770822000,1770390000,68280.0,1,0.79
+kalshi_macro,KXPAYROLLS-26JAN-T125000,KXPAYROLLS-26JAN,Will above 125000 jobs be added in January 2026?,1770822000,1770390000,105529.0,1,0.08
+kalshi_macro,KXPAYROLLS-26JAN-T100000,KXPAYROLLS-26JAN,Will above 100000 jobs be added in January 2026?,1770822000,1770390000,59203.0,1,0.15
+kalshi_macro,KXPAYROLLS-26JAN-T10000,KXPAYROLLS-26JAN,Will above 10000 jobs be added in January 2026?,1770822000,1770390000,27054.0,1,0.82
+kalshi_macro,KXPAYROLLS-26JAN-T0,KXPAYROLLS-26JAN,Will above 0 jobs be added in January 2026?,1770822000,1770390000,76655.0,1,0.85
+kalshi_macro,KXPAYROLLS-25DEC-T90000,KXPAYROLLS-25DEC,Will above 90000 jobs be added in December 2025?,1767965340,1767970800,28415.0,0,0.35
+kalshi_macro,KXPAYROLLS-25DEC-T80000,KXPAYROLLS-25DEC,Will above 80000 jobs be added in December 2025?,1767965340,1767970800,45082.0,0,0.51
+kalshi_macro,KXPAYROLLS-25DEC-T70000,KXPAYROLLS-25DEC,Will above 70000 jobs be added in December 2025?,1767965340,1767970800,45199.0,0,0.57
+kalshi_macro,KXPAYROLLS-25DEC-T60000,KXPAYROLLS-25DEC,Will above 60000 jobs be added in December 2025?,1767965340,1767970800,35532.0,0,0.57
+kalshi_macro,KXPAYROLLS-25DEC-T50000,KXPAYROLLS-25DEC,Will above 50000 jobs be added in December 2025?,1767965340,1767970800,44197.0,0,0.64
+kalshi_macro,KXPAYROLLS-25DEC-T40000,KXPAYROLLS-25DEC,Will above 40000 jobs be added in December 2025?,1767965340,1767970800,58425.0,1,0.73
+kalshi_macro,KXPAYROLLS-25DEC-T30000,KXPAYROLLS-25DEC,Will above 30000 jobs be added in December 2025?,1767965340,1767970800,60060.0,1,0.84
+kalshi_macro,KXPAYROLLS-25DEC-T20000,KXPAYROLLS-25DEC,Will above 20000 jobs be added in December 2025?,1767965340,1767970800,53633.0,1,0.83
+kalshi_macro,KXPAYROLLS-25DEC-T125000,KXPAYROLLS-25DEC,Will above 125000 jobs be added in December 2025?,1767965340,1767970800,38376.0,0,0.18
+kalshi_macro,KXPAYROLLS-25DEC-T100000,KXPAYROLLS-25DEC,Will above 100000 jobs be added in December 2025?,1767965340,1767970800,23810.0,0,0.29
+kalshi_macro,KXPAYROLLS-25DEC-T10000,KXPAYROLLS-25DEC,Will above 10000 jobs be added in December 2025?,1767965340,1767970800,49034.0,1,0.87
+kalshi_macro,KXPAYROLLS-25NOV-T200000,KXPAYROLLS-25NOV,Will above 200000 jobs be added in November 2025?,1765891740,1764946800,25659.0,0,0.04
+kalshi_macro,KXPAYROLLS-25NOV-T150000,KXPAYROLLS-25NOV,Will above 150000 jobs be added in November 2025?,1765891740,1764946800,37417.0,0,0.1
+kalshi_macro,KXPAYROLLS-25NOV-T100000,KXPAYROLLS-25NOV,Will above 100000 jobs be added in November 2025?,1765891740,1764946800,199302.0,0,0.25
+kalshi_macro,KXPAYROLLS-25NOV-T0,KXPAYROLLS-25NOV,Will above 0 jobs be added in November 2025?,1765891740,1764946800,139551.0,1,0.83
+kalshi_macro,KXPAYROLLS-25OCT-T50000,KXPAYROLLS-25OCT,Will above 50000 jobs be added in October 2025?,1762522140,1762527600,38078.0,0,0.19
+kalshi_macro,KXPAYROLLS-25AUG-T75000,KXPAYROLLS-25AUG,Will above 75000 jobs be added in August 2025?,1757075340,1757075100,103704.0,0,0.49
+kalshi_macro,KXPAYROLLS-25AUG-T25000,KXPAYROLLS-25AUG,Will above 25000 jobs be added in August 2025?,1757075340,1757075100,260014.0,0,0.85
+kalshi_macro,KXPAYROLLS-25SEP-T75000,KXPAYROLLS-25SEP,Will above 75000 jobs be added in September 2025?,1759494540,1759500000,229487.0,1,0.21
+kalshi_macro,KXPAYROLLS-25SEP-T50000,KXPAYROLLS-25SEP,Will above 50000 jobs be added in September 2025?,1759494540,1759500000,218963.0,1,0.44
+kalshi_macro,KXPAYROLLS-25SEP-T25000,KXPAYROLLS-25SEP,Will above 25000 jobs be added in September 2025?,1759494540,1759500000,393253.0,1,0.67
+kalshi_macro,KXPAYROLLS-25SEP-T-100000,KXPAYROLLS-25SEP,Will above -100000 jobs be added in September 2025?,1759494540,1759500000,94138.0,1,0.97
+kalshi_macro,KXPAYROLLS-25JUL-T125000,KXPAYROLLS-25JUL,Will above 125000 jobs be added in July 2025?,1754051340,1754056800,55486.0,0,0.56
+kalshi_macro,KXPAYROLLS-25AUG-T200000,KXPAYROLLS-25AUG,Will above 200000 jobs be added in August 2025?,1757075340,1757075100,113300.0,0,0.04
+kalshi_macro,KXPAYROLLS-25AUG-T100000,KXPAYROLLS-25AUG,Will above 100000 jobs be added in August 2025?,1757075340,1757075100,327177.0,0,0.3
+kalshi_macro,KXPAYROLLS-25JUL-T200000,KXPAYROLLS-25JUL,Will above 200000 jobs be added in July 2025?,1754051340,1754056800,141935.0,0,0.06
+kalshi_macro,KXPAYROLLS-25JUL-T150000,KXPAYROLLS-25JUL,Will above 150000 jobs be added in July 2025?,1754051340,1754056800,366375.0,0,0.18
+kalshi_macro,KXPAYROLLS-25JUL-T-100000,KXPAYROLLS-25JUL,Will above -100000 jobs be added in July 2025?,1754051340,1754056800,16157.0,1,0.98
+kalshi_macro,KXPAYROLLS-25JUL-T100000,KXPAYROLLS-25JUL,Will above 100000 jobs be added in July 2025?,1754051340,1754056800,946048.0,0,0.88
+kalshi_macro,KXPAYROLLS-25JUL-T0,KXPAYROLLS-25JUL,Will above 0 jobs be added in July 2025?,1754051340,1754056800,93477.0,1,0.99
+kalshi_macro,KXPAYROLLS-25JUN-T100000,KXPAYROLLS-25JUN,Will above 100000 jobs be added in June 2025?,1751545500,1751545500,443701.0,1,0.75
+kalshi_macro,KXPAYROLLS-25MAY-T100000,KXPAYROLLS-25MAY,Will above 100000 jobs be added in May 2025?,1749212700,1749212700,815969.0,1,0.84
+kalshi_macro,KXPAYROLLS-25MAY-T-100000,KXPAYROLLS-25MAY,Will above -100000 jobs be added in May 2025?,1749212700,1749212700,48498.0,1,0.98
+kalshi_macro,KXPAYROLLS-25APR-T200000,KXPAYROLLS-25APR,Will above 200000 jobs be added in April 2025?,1746188700,1746188700,304684.0,0,0.1
+kalshi_macro,KXPAYROLLS-25APR-T150000,KXPAYROLLS-25APR,Will above 150000 jobs be added in April 2025?,1746188700,1746188700,454280.0,1,0.26
+kalshi_macro,KXPAYROLLS-25APR-T100000,KXPAYROLLS-25APR,Will above 100000 jobs be added in April 2025?,1746188700,1746188700,779465.0,1,0.65
+kalshi_macro,KXPAYROLLS-25APR-T0,KXPAYROLLS-25APR,Will above 0 jobs be added in April 2025?,1746188700,1746188700,408545.0,1,0.96
+kalshi_macro,KXPAYROLLS-25APR-T-100000,KXPAYROLLS-25APR,Will above -100000 jobs be added in April 2025?,1746188700,1746188700,149615.0,1,0.96
+kalshi_macro,KXPAYROLLS-25MAR-T150000,KXPAYROLLS-25MAR,Will above 150000 jobs be added in March 2025?,1743769500,1743769500,46996.0,1,0.5
+kalshi_macro,KXPAYROLLS-25FEB-T250000,KXPAYROLLS-25FEB,Will above 250000 jobs be added in February 2025?,1741353900,1741353900,23069.0,0,0.04
+kalshi_macro,KXPAYROLLS-25FEB-T200000,KXPAYROLLS-25FEB,Will above 200000 jobs be added in February 2025?,1741353900,1741353900,30811.0,0,0.22
+kalshi_macro,KXPAYROLLS-25JAN-T256000,KXPAYROLLS-25JAN,Will above 256000 jobs be added in January 2025?,1738934700,1738934700,43120.0,0,0.41
+kalshi_macro,KXPAYROLLS-25JAN-T300000,KXPAYROLLS-25JAN,Will above 300000 jobs be added in January 2025?,1738934700,1738934700,60302.0,0,0.25
+kalshi_macro,KXPAYROLLS-25JAN-T250000,KXPAYROLLS-25JAN,Will above 250000 jobs be added in January 2025?,1738934700,1738934700,57393.0,0,0.5
+kalshi_macro,KXFEDDECISION-26SEP-H26,KXFEDDECISION-26SEP,Will the Federal Reserve Hike rates by >25bps at their September 2026 meeting?,1789581540,1789581900,19945019.56,0,0.01
+kalshi_macro,KXFEDDECISION-26SEP-H25,KXFEDDECISION-26SEP,Will the Federal Reserve Hike rates by 25bps at their September 2026 meeting?,1789581540,1789581900,18770408.08,1,0.87
+kalshi_macro,KXFEDDECISION-26SEP-H0,KXFEDDECISION-26SEP,Will the Federal Reserve Hike rates by 0bps at their September 2026 meeting?,1789581540,1789581900,48286115.02,0,0.14
+kalshi_macro,KXFEDDECISION-26SEP-C26,KXFEDDECISION-26SEP,Will the Federal Reserve Cut rates by >25bps at their September 2026 meeting?,1789581540,1789581900,2370153.9,0,0.01
+kalshi_macro,KXFEDDECISION-26SEP-C25,KXFEDDECISION-26SEP,Will the Federal Reserve Cut rates by 25bps at their September 2026 meeting?,1789581540,1789581900,13833555.97,0,0.01
+kalshi_macro,KXFEDDECISION-26JUL-H26,KXFEDDECISION-26JUL,Will the Federal Reserve Hike rates by >25bps at their July 2026 meeting?,1785347940,1785348300,15632302.75,0,0.01
+kalshi_macro,KXFEDDECISION-26JUL-H25,KXFEDDECISION-26JUL,Will the Federal Reserve Hike rates by 25bps at their July 2026 meeting?,1785347940,1785348300,19713687.51,0,0.21
+kalshi_macro,KXFEDDECISION-26JUL-H0,KXFEDDECISION-26JUL,Will the Federal Reserve Hike rates by 0bps at their July 2026 meeting?,1785347940,1785348300,23802367.03,1,0.8
+kalshi_macro,KXFEDDECISION-26JUL-C26,KXFEDDECISION-26JUL,Will the Federal Reserve Cut rates by >25bps at their July 2026 meeting?,1785347940,1785348300,2330631.58,0,0.01
+kalshi_macro,KXFEDDECISION-26JUL-C25,KXFEDDECISION-26JUL,Will the Federal Reserve Cut rates by 25bps at their July 2026 meeting?,1785347940,1785348300,7276758.07,0,0.01
+kalshi_macro,KXFEDDECISION-26JUN-H26,KXFEDDECISION-26JUN,Will the Federal Reserve Hike rates by >25bps at their June 2026 meeting?,1781719140,1781722800,1608414.91,0,0.01
+kalshi_macro,KXFEDDECISION-26JUN-H25,KXFEDDECISION-26JUN,Will the Federal Reserve Hike rates by 25bps at their June 2026 meeting?,1781719140,1781722800,6471952.48,0,0.01
+kalshi_macro,KXFEDDECISION-26JUN-H0,KXFEDDECISION-26JUN,Will the Federal Reserve Hike rates by 0bps at their June 2026 meeting?,1781719140,1781722800,11917184.36,1,0.99
+kalshi_macro,KXFEDDECISION-26JUN-C26,KXFEDDECISION-26JUN,Will the Federal Reserve Cut rates by >25bps at their June 2026 meeting?,1781719140,1781722800,3382986.13,0,0.01
+kalshi_macro,KXFEDDECISION-26JUN-C25,KXFEDDECISION-26JUN,Will the Federal Reserve Cut rates by 25bps at their June 2026 meeting?,1781719140,1781722800,9796684.97,0,0.01
+kalshi_macro,KXFEDDECISION-26APR-H26,KXFEDDECISION-26APR,Will the Federal Reserve Hike rates by >25bps at their April 2026 meeting?,1777485540,1777485900,1212514.75,0,0.01
+kalshi_macro,KXFEDDECISION-26APR-H25,KXFEDDECISION-26APR,Will the Federal Reserve Hike rates by 25bps at their April 2026 meeting?,1777485540,1777485900,4122068.96,0,0.01
+kalshi_macro,KXFEDDECISION-26APR-H0,KXFEDDECISION-26APR,Will the Federal Reserve Hike rates by 0bps at their April 2026 meeting?,1777485540,1777485900,6884363.13,1,0.99
+kalshi_macro,KXFEDDECISION-26APR-C26,KXFEDDECISION-26APR,Will the Federal Reserve Cut rates by >25bps at their April 2026 meeting?,1777485540,1777485900,1784201.99,0,0.01
+kalshi_macro,KXFEDDECISION-26APR-C25,KXFEDDECISION-26APR,Will the Federal Reserve Cut rates by 25bps at their April 2026 meeting?,1777485540,1777485900,5803643.83,0,0.01
+kalshi_macro,KXFEDDECISION-26MAR-H26,KXFEDDECISION-26MAR,Will the Federal Reserve Hike rates by >25bps at their March 2026 meeting?,1773856740,1773857100,270016.0,0,0.01
+kalshi_macro,KXFEDDECISION-26MAR-H25,KXFEDDECISION-26MAR,Will the Federal Reserve Hike rates by 25bps at their March 2026 meeting?,1773856740,1773857100,1713234.0,0,0.01
+kalshi_macro,KXFEDDECISION-26MAR-H0,KXFEDDECISION-26MAR,Will the Federal Reserve Hike rates by 0bps at their March 2026 meeting?,1773856740,1773857100,13370432.0,1,0.99
+kalshi_macro,KXFEDDECISION-26MAR-C26,KXFEDDECISION-26MAR,Will the Federal Reserve Cut rates by >25bps at their March 2026 meeting?,1773856740,1773857100,4697935.0,0,0.01
+kalshi_macro,KXFEDDECISION-26MAR-C25,KXFEDDECISION-26MAR,Will the Federal Reserve Cut rates by 25bps at their March 2026 meeting?,1773856740,1773857100,14345705.0,0,0.01
+kalshi_macro,KXFEDDECISION-26JAN-H26,KXFEDDECISION-26JAN,Will the Federal Reserve Hike rates by >25bps at their January 2026 meeting?,1769626740,1769627100,290042.0,0,0.01
+kalshi_macro,KXFEDDECISION-26JAN-H25,KXFEDDECISION-26JAN,Will the Federal Reserve Hike rates by 25bps at their January 2026 meeting?,1769626740,1769627100,1462769.0,0,0.01
+kalshi_macro,KXFEDDECISION-26JAN-H0,KXFEDDECISION-26JAN,Will the Federal Reserve Hike rates by 0bps at their January 2026 meeting?,1769626740,1769627100,10488486.0,1,0.99
+kalshi_macro,KXFEDDECISION-26JAN-C26,KXFEDDECISION-26JAN,Will the Federal Reserve Cut rates by >25bps at their January 2026 meeting?,1769626740,1769627100,5268472.0,0,0.01
+kalshi_macro,KXFEDDECISION-26JAN-C25,KXFEDDECISION-26JAN,Will the Federal Reserve Cut rates by 25bps at their January 2026 meeting?,1769626740,1769627100,18466757.0,0,0.02
+kalshi_macro,KXFEDDECISION-25DEC-H26,KXFEDDECISION-25DEC,Will the Federal Reserve Hike rates by >25bps at their December 2025 meeting?,1765393140,1765393500,113500.0,0,0.01
+kalshi_macro,KXFEDDECISION-25DEC-H25,KXFEDDECISION-25DEC,Will the Federal Reserve Hike rates by 25bps at their December 2025 meeting?,1765393140,1765393500,308409.0,0,0.01
+kalshi_macro,KXFEDDECISION-25DEC-H0,KXFEDDECISION-25DEC,Will the Federal Reserve Hike rates by 0bps at their December 2025 meeting?,1765393140,1765393500,15760947.0,0,0.04
+kalshi_macro,KXFEDDECISION-25DEC-C25,KXFEDDECISION-25DEC,Will the Federal Reserve Cut rates by 25bps at their December 2025 meeting?,1765393140,1765393500,12184561.0,1,0.97
+kalshi_macro,KXFEDDECISION-25DEC-C26,KXFEDDECISION-25DEC,Will the Federal Reserve Cut rates by >25bps at their December 2025 meeting?,1765393140,1765393500,11614979.0,0,0.01
+kalshi_macro,KXFEDDECISION-25OCT-H26,KXFEDDECISION-25OCT,Will the Federal Reserve Hike rates by >25bps at their October 2025 meeting?,1761760740,1761761100,127186.0,0,0.01
+kalshi_macro,KXFEDDECISION-25OCT-H25,KXFEDDECISION-25OCT,Will the Federal Reserve Hike rates by 25bps at their October 2025 meeting?,1761760740,1761761100,221464.0,0,0.01
+kalshi_macro,KXFEDDECISION-25OCT-H0,KXFEDDECISION-25OCT,Will the Federal Reserve Hike rates by 0bps at their October 2025 meeting?,1761760740,1761761100,15137495.0,0,0.02
+kalshi_macro,KXFEDDECISION-25OCT-C26,KXFEDDECISION-25OCT,Will the Federal Reserve Cut rates by >25bps at their October 2025 meeting?,1761760740,1761761100,13693429.0,0,0.01
+kalshi_macro,KXFEDDECISION-25OCT-C25,KXFEDDECISION-25OCT,Will the Federal Reserve Cut rates by 25bps at their October 2025 meeting?,1761760740,1761761100,9914224.0,1,0.98
+kalshi_macro,KXFEDDECISION-25SEP-H26,KXFEDDECISION-25SEP,Will the Federal Reserve Hike rates by >25bps at their September 2025 meeting?,1758131700,1758132300,525757.0,0,0.01
+kalshi_macro,KXFEDDECISION-25SEP-H25,KXFEDDECISION-25SEP,Will the Federal Reserve Hike rates by 25bps at their September 2025 meeting?,1758131700,1758132300,1144857.0,0,0.01
+kalshi_macro,KXFEDDECISION-25SEP-H0,KXFEDDECISION-25SEP,Will the Federal Reserve Hike rates by 0bps at their September 2025 meeting?,1758131700,1758132300,42718863.0,0,0.02
+kalshi_macro,KXFEDDECISION-25SEP-C26,KXFEDDECISION-25SEP,Will the Federal Reserve Cut rates by >25bps at their September 2025 meeting?,1758131700,1758132300,29261331.0,0,0.04
+kalshi_macro,KXFEDDECISION-25SEP-C25,KXFEDDECISION-25SEP,Will the Federal Reserve Cut rates by 25bps at their September 2025 meeting?,1758131700,1758132300,18168848.0,1,0.95
+kalshi_macro,KXFEDDECISION-25JUL-H26,KXFEDDECISION-25JUL,Will the Federal Reserve Hike rates by >25bps at their July 2025 meeting?,1753898100,1753898700,161263.0,0,0.01
+kalshi_macro,KXFEDDECISION-25JUL-H25,KXFEDDECISION-25JUL,Will the Federal Reserve Hike rates by 25bps at their July 2025 meeting?,1753898100,1753898700,558764.0,0,0.01
+kalshi_macro,KXFEDDECISION-25JUL-H0,KXFEDDECISION-25JUL,Will the Federal Reserve Hike rates by 0bps at their July 2025 meeting?,1753898100,1753898700,15032203.0,1,0.97
+kalshi_macro,KXFEDDECISION-25JUL-C26,KXFEDDECISION-25JUL,Will the Federal Reserve Cut rates by >25bps at their July 2025 meeting?,1753898100,1753898700,11766116.0,0,0.01
+kalshi_macro,KXFEDDECISION-25JUL-C25,KXFEDDECISION-25JUL,Will the Federal Reserve Cut rates by 25bps at their July 2025 meeting?,1753898100,1753898700,20535325.0,0,0.03
+kalshi_macro,KXFEDDECISION-25JUN-H26,KXFEDDECISION-25JUN,Will the Federal Reserve Hike rates by >25bps at their June 2025 meeting?,1750269300,1750269900,231169.0,0,0.01
+kalshi_macro,KXFEDDECISION-25JUN-H25,KXFEDDECISION-25JUN,Will the Federal Reserve Hike rates by 25bps at their June 2025 meeting?,1750269300,1750269900,911763.0,0,0.01
+kalshi_macro,KXFEDDECISION-25JUN-H0,KXFEDDECISION-25JUN,Will the Federal Reserve Hike rates by 0bps at their June 2025 meeting?,1750269300,1750269900,12292142.0,1,0.97
+kalshi_macro,KXFEDDECISION-25JUN-C26,KXFEDDECISION-25JUN,Will the Federal Reserve Cut rates by >25bps at their June 2025 meeting?,1750269300,1750269900,6007639.0,0,0.01
+kalshi_macro,KXFEDDECISION-25JUN-C25,KXFEDDECISION-25JUN,Will the Federal Reserve Cut rates by 25bps at their June 2025 meeting?,1750269300,1750269900,17062008.0,0,0.03
+kalshi_macro,KXFEDDECISION-25MAY-H26,KXFEDDECISION-25MAY,Will the Federal Reserve Hike rates by >25bps at their May 2025 meeting?,1746640500,1746641100,740332.0,0,0.01
+kalshi_macro,KXFEDDECISION-25MAY-H25,KXFEDDECISION-25MAY,Will the Federal Reserve Hike rates by 25bps at their May 2025 meeting?,1746640500,1746641100,2008280.0,0,0.01
+kalshi_macro,KXFEDDECISION-25MAY-H0,KXFEDDECISION-25MAY,Will the Federal Reserve Hike rates by 0bps at their May 2025 meeting?,1746640500,1746641100,13237803.0,1,0.96
+kalshi_macro,KXFEDDECISION-25MAY-C26,KXFEDDECISION-25MAY,Will the Federal Reserve Cut rates by >25bps at their May 2025 meeting?,1746640500,1746641100,7617148.0,0,0.01
+kalshi_macro,KXFEDDECISION-25MAY-C25,KXFEDDECISION-25MAY,Will the Federal Reserve Cut rates by 25bps at their May 2025 meeting?,1746640500,1746641100,17739576.0,0,0.04
+kalshi_macro,KXFEDDECISION-25MAR-H25,KXFEDDECISION-25MAR,Will the Federal Reserve Hike rates by 25bps at their March 2025 meeting?,1742406900,1742407500,157202.0,0,0.01
+kalshi_macro,KXFEDDECISION-25MAR-H0,KXFEDDECISION-25MAR,Will the Federal Reserve Hike rates by 0bps at their March 2025 meeting?,1742406900,1742407500,1322446.0,1,0.99
+kalshi_macro,KXFEDDECISION-25MAR-C25,KXFEDDECISION-25MAR,Will the Federal Reserve Cut rates by 25bps at their March 2025 meeting?,1742406900,1742407500,944579.0,0,0.01
+kalshi_macro,KXFEDDECISION-25MAR-C26,KXFEDDECISION-25MAR,Will the Federal Reserve Cut rates by >25bps at their March 2025 meeting?,1742406900,1742407500,345005.0,0,0.01
+kalshi_macro,KXFEDDECISION-25JAN-H0,KXFEDDECISION-25JAN,Will the Federal Reserve Hike rates by 0bps at their January 2025 meeting?,1738176900,1738177500,942876.0,1,0.99
+kalshi_macro,KXFEDDECISION-25JAN-C26,KXFEDDECISION-25JAN,Will the Federal Reserve Cut rates by >25bps at their January 2025 meeting?,1738176900,1738177500,93740.0,0,0.01
+kalshi_macro,KXFEDDECISION-25JAN-C25,KXFEDDECISION-25JAN,Will the Federal Reserve Cut rates by 25bps at their January 2025 meeting?,1738176900,1738177500,938590.0,0,0.02
+kalshi_macro,KXFEDDECISION-24DEC-H0,KXFEDDECISION-24DEC,Will the Federal Reserve Hike rates by 0bps at their December 2024 meeting?,1734548100,1734548700,1204354.0,0,0.05
+kalshi_macro,KXFEDDECISION-24DEC-C25,KXFEDDECISION-24DEC,Will the Federal Reserve Cut rates by 25bps at their December 2024 meeting?,1734548100,1734548700,1573321.0,1,0.96
+kalshi_macro,KXFEDDECISION-24DEC-C26,KXFEDDECISION-24DEC,Will the Federal Reserve Cut rates by >25bps at their December 2024 meeting?,1734548100,1734548700,755775.0,0,0.01
+kalshi_macro,FEDDECISION-24NOV-H0,FEDDECISION-24NOV,Will the Federal Reserve Hike rates by 0bps at their November 2024 meeting?,1731005700,1731006300,385296.0,0,0.02
+kalshi_macro,FEDDECISION-24NOV-C26,FEDDECISION-24NOV,Will the Federal Reserve Cut rates by >25bps at their November 2024 meeting?,1731005700,1731006300,307242.0,0,0.01
+kalshi_macro,FEDDECISION-24NOV-C25,FEDDECISION-24NOV,Will the Federal Reserve Cut rates by 25bps at their November 2024 meeting?,1731005700,1731006300,406066.0,1,0.96
+kalshi_macro,FEDDECISION-24SEP-H0,FEDDECISION-24SEP,Will the Federal Reserve Hike rates by 0bps at their September 2024 meeting?,1726682100,1726682700,718309.0,0,0.03
+kalshi_macro,FEDDECISION-24SEP-C26,FEDDECISION-24SEP,Will the Federal Reserve Cut rates by >25bps at their September 2024 meeting?,1726682100,1726682700,920181.0,1,0.54
+kalshi_macro,FEDDECISION-24SEP-C25,FEDDECISION-24SEP,Will the Federal Reserve Cut rates by 25bps at their September 2024 meeting?,1726682100,1726682700,807315.0,0,0.48
+kalshi_macro,FEDDECISION-24JUL-H0,FEDDECISION-24JUL,Will the Federal Reserve Hike rates by 0bps at their July 2024 meeting?,1722448500,1722449100,513208.0,1,0.98
+kalshi_macro,FEDDECISION-24JUL-C25,FEDDECISION-24JUL,Will the Federal Reserve Cut rates by 25bps at their July 2024 meeting?,1722448500,1722449100,566064.0,0,0.03
+kalshi_macro,FEDDECISION-24JUN-H25,FEDDECISION-24JUN,Will the Federal Reserve Hike rates by 25bps at their June 2024 meeting?,1718214900,1718215500,22016.0,0,0.01
+kalshi_macro,FEDDECISION-24JUN-C25,FEDDECISION-24JUN,Will the Federal Reserve Cut rates by 25bps at their June 2024 meeting?,1718214900,1718215500,407221.0,0,0.02
+kalshi_macro,FEDDECISION-24MAY-H25,FEDDECISION-24MAY,Will the Federal Reserve Hike rates by 25bps at their May 2024 meeting?,1714586100,1714586700,20983.0,0,0.02
+kalshi_macro,FEDDECISION-24MAY-H0,FEDDECISION-24MAY,Will the Federal Reserve Hike rates by 0bps at their May 2024 meeting?,1714586100,1714586700,333580.0,1,0.99
+kalshi_macro,FEDDECISION-24MAY-C25,FEDDECISION-24MAY,Will the Federal Reserve Cut rates by 25bps at their May 2024 meeting?,1714586100,1714586700,248882.0,0,0.02
+kalshi_macro,FEDDECISION-24MAR20-H25,FEDDECISION-24MAR20,Will the Federal Reserve Hike rates by 25bps at their March 2024 meeting?,1710957300,1710957900,15481.0,0,0.01
+kalshi_macro,FEDDECISION-23DEC-H25,FEDDECISION-23DEC,Will the Federal Reserve Hike rates by 25bps at their December 2023 meeting?,1702493700,1702494300,48712.0,0,0.01
+kalshi_macro,FEDDECISION-23DEC-H0,FEDDECISION-23DEC,Will the Federal Reserve Hike rates by 0bps at their December 2023 meeting?,1702493700,1702494300,81794.0,1,0.98
+kalshi_macro,FEDDECISION-23DEC-C25,FEDDECISION-23DEC,Will the Federal Reserve Cut rates by 25bps at their December 2023 meeting?,1702493700,1702494300,10535.0,0,0.01
+kalshi_macro,FEDDECISION-23NOV-H25,FEDDECISION-23NOV,Will the Federal Reserve Hike rates by 25bps at their November 2023 meeting?,1698861300,1698861900,146825.0,0,0.01
+kalshi_macro,FEDDECISION-23NOV-H0,FEDDECISION-23NOV,Will the Federal Reserve Hike rates by 0bps at their November 2023 meeting?,1698861300,1698861900,141476.0,1,0.99
+kalshi_macro,FEDDECISION-23NOV-C26,FEDDECISION-23NOV,Will the Federal Reserve Cut rates by >25bps at their November 2023 meeting?,1698861300,1698861900,5510.0,0,0.01
+kalshi_macro,FEDDECISION-23SEP-H25,FEDDECISION-23SEP,Will the Federal Reserve Hike rates by 25bps at their September 2023 meeting?,1695232500,1695233100,138085.0,0,0.01
+kalshi_macro,FEDDECISION-23SEP-H0,FEDDECISION-23SEP,Will the Federal Reserve Hike rates by 0bps at their September 2023 meeting?,1695232500,1695233100,106598.0,1,0.97
+kalshi_macro,FEDDECISION-23JUL-H25,FEDDECISION-23JUL,Will the Federal Reserve Hike rates by 25bps at their July 2023 meeting?,1690394100,1690394700,76525.0,1,0.99
+kalshi_macro,FEDDECISION-23JUL-H0,FEDDECISION-23JUL,Will the Federal Reserve Hike rates by 0bps at their July 2023 meeting?,1690394100,1690394700,122636.0,0,0.01
+kalshi_macro,FEDDECISION-23JUN-H25,FEDDECISION-23JUN,Will the Federal Reserve Hike rates by 25bps at their June 2023 meeting?,1686765300,1687370700,155870.0,0,0.05
+kalshi_macro,FEDDECISION-23JUN-H0,FEDDECISION-23JUN,Will the Federal Reserve Hike rates by 0bps at their June 2023 meeting?,1686765300,1687370700,187855.0,1,0.95
+kalshi_macro,FEDDECISION-23JUN-C25,FEDDECISION-23JUN,Will the Federal Reserve Cut rates by 25bps at their June 2023 meeting?,1686765300,1687370700,74914.0,0,0.01
+kalshi_macro,FEDDECISION-23MAY-H50,FEDDECISION-23MAY,Will the Federal Reserve Hike rates by 50 at their May 2023 meeting?,1683136500,1683122400,10009.0,0,0.01
+kalshi_macro,FEDDECISION-23MAY-H25,FEDDECISION-23MAY,Will the Federal Reserve Hike rates by 25 at their May 2023 meeting?,1683136500,1683122400,178672.0,1,0.93
+kalshi_macro,FEDDECISION-23MAY-H0,FEDDECISION-23MAY,Will the Federal Reserve Hike rates by 0 at their May 2023 meeting?,1683136500,1683122400,138918.0,0,0.07

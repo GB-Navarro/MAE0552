@@ -1,0 +1,220 @@
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+% Apresentação: Compressão e critério de Kelly
+%
+% Tema adaptado do modelo "IME-template" (IME-USP), de Lucas Amaral Taylor,
+% https://github.com/lucasamtaylor01/IME-template, que por sua vez adapta o modelo de
+% Giovanni Spadaro e o "Beamer Presentation" de Vel (LaTeXTemplates.com).
+% Licença do modelo: CC BY-NC-SA 4.0 (https://creativecommons.org/licenses/by-nc-sa/4.0/).
+% Cores: Manual de Identidade Visual do IME (2021): azul principal RGB(20,45,105),
+% azul complementar RGB(0,100,160).
+%
+% Compilar:  latexmk -pdf -interaction=nonstopmode main.tex
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\documentclass[
+    11pt,
+    aspectratio=169,    % 16:9 (o modelo original usa 4:3; remova esta linha para voltar)
+]{beamer}
+\graphicspath{{img/}{../figuras/}}
+
+%----------------------------------------------------------------------------------------
+% PACOTES
+%----------------------------------------------------------------------------------------
+\usepackage[brazilian]{babel}
+\usepackage{
+    booktabs,
+    palatino,
+    subcaption,
+    amsmath, amssymb, mathtools,
+    array,
+    tikz
+}
+\usepackage[default]{opensans}
+
+%----------------------------------------------------------------------------------------
+% TEMA PROPRIO (identidade IME-USP: cores, logo e nome do instituto)
+% Layout limpo: fundo branco, titulo a esquerda com filete azul, rodape discreto.
+%----------------------------------------------------------------------------------------
+\usetheme{default}
+\useinnertheme{circles}
+\setbeamertemplate{navigation symbols}{}
+
+\definecolor{primaryColor}{RGB}{20,45,105}
+\definecolor{secondaryColor}{RGB}{0,100,160}
+\definecolor{cinzaTexto}{RGB}{110,115,125}
+
+\setbeamercolor{structure}{fg=primaryColor}
+\setbeamercolor{frametitle}{fg=primaryColor}
+\setbeamercolor{title}{fg=primaryColor}
+\setbeamercolor{item}{fg=secondaryColor}
+\setbeamerfont{frametitle}{series=\bfseries,size=\Large}
+\setbeamerfont{footline}{size=\tiny}
+
+\setbeamersize{text margin left=1.2cm,text margin right=1.2cm}
+
+
+\newcommand{\titleshift}{0cm}
+% formato "com barra": barra lateral em todas as páginas do quadro + margem esquerda larga.
+% Uso: {\ComBarra \begin{frame}\corpoIME ...\end{frame}}
+\newcommand{\corpoIME}{\leftskip=1.6cm\relax}
+\newcommand{\ComBarra}{%
+    \renewcommand{\titleshift}{1.6cm}%
+    \setbeamertemplate{background}{%
+        \begin{tikzpicture}[remember picture,overlay]
+            \fill[primaryColor] (current page.north west) rectangle ([xshift=0.9cm]current page.south west);
+            \fill[secondaryColor] ([xshift=0.9cm]current page.north west) rectangle ([xshift=1.05cm]current page.south west);
+        \end{tikzpicture}}%
+}
+% titulo do quadro: texto azul-escuro + filete azul
+\setbeamertemplate{frametitle}{%
+    \vskip 0.2cm
+    \begin{beamercolorbox}[wd=\paperwidth,leftskip=\dimexpr1.2cm+\titleshift\relax,rightskip=1.2cm]{frametitle}
+        \usebeamerfont{frametitle}\insertframetitle\strut
+    \end{beamercolorbox}
+    \vskip -0.05cm
+    {\color{secondaryColor}\hspace*{\titleshift}\rule{2.2cm}{2.2pt}}
+    \vskip 0.05cm
+}
+
+% rodape: logo pequeno, titulo curto, secao atual e pagina
+\setbeamertemplate{footline}{%
+    \vbox to 1.15cm{%
+        \vfill
+        \hbox to \paperwidth{%
+            \hspace*{1.2cm}%
+            \raisebox{-0.08cm}{\includegraphics[height=0.4cm]{img/logo_IME.png}}%
+            \hspace{0.4cm}%
+            \textcolor{cinzaTexto}{\usebeamerfont{footline}\insertshortinstitute\ \textbar\ MAE0552 -- Introdução à Teoria da Informação (2026)}%
+            \hfill
+            \textcolor{cinzaTexto}{\usebeamerfont{footline}\insertsection\ \ }%
+            \textcolor{primaryColor}{\usebeamerfont{footline}\bfseries\insertframenumber\,/\,\inserttotalframenumber}%
+            \hspace*{1.2cm}}%
+        \vskip 0.3cm}%
+}
+
+% divisoria de secao: fundo azul-escuro
+\AtBeginSection[]{%
+    \begin{frame}[plain,noframenumbering]
+        \begin{tikzpicture}[remember picture,overlay]
+            \fill[primaryColor] (current page.north west) rectangle (current page.south east);
+        \end{tikzpicture}
+        \vfill
+        \hspace*{0.6cm}{\color{white}\huge\bfseries\insertsection}\par
+        \vspace{0.3cm}
+        \hspace*{0.6cm}{\color{secondaryColor!60!white}\rule{3cm}{2.5pt}}
+        \vfill
+    \end{frame}
+}
+
+%----------------------------------------------------------------------------------------
+% BIBLIOGRAFIA
+%----------------------------------------------------------------------------------------
+\usepackage[style=alphabetic,backend=biber]{biblatex}
+\addbibresource{bibliografia.bib}
+% bibliografia com a margem esquerda larga do formato "com barra" (1,6 cm a mais)
+\defbibenvironment{bibliography}
+    {\list{\printtext[labelalphawidth]{\printfield{labelprefix}\printfield{labelalpha}}}
+        {\setlength{\labelwidth}{\labelalphawidth}%
+         \setlength{\labelsep}{\biblabelsep}%
+         \setlength{\leftmargin}{\dimexpr\labelwidth+\labelsep+1.6cm\relax}%
+         \setlength{\itemsep}{\bibitemsep}%
+         \setlength{\parsep}{\bibparsep}%
+         \renewcommand*{\makelabel}[1]{\hss##1}}}
+    {\endlist}
+    {\item}
+
+%----------------------------------------------------------------------------------------
+% INFORMAÇÕES DA APRESENTAÇÃO  (editar)
+%----------------------------------------------------------------------------------------
+\title[Compressão e critério de Kelly]{Compressão e critério de Kelly:\\ um dicionário entre bits e crescimento do capital}
+\subtitle{Mercados preditivos como pano de fundo}
+\author[Navarro e Freitas]{Gabriel Navarro e Guilherme Freitas}
+\institute[IME-USP]{\small Instituto de Matemática e Estatística (IME-USP)\\ Trabalho final de Teoria da Informação}
+\date[Dez/2026]{Dezembro / 2026}
+
+%----------------------------------------------------------------------------------------
+% CAIXAS COLORIDAS (do modelo IME)
+%----------------------------------------------------------------------------------------
+\usepackage[most]{tcolorbox}
+\definecolor{Azul1}{HTML}{368FC5}
+\definecolor{Azul2}{HTML}{5EA9D6}
+\definecolor{Azul3}{HTML}{8ABFE0}
+\definecolor{Azul4}{HTML}{B5D4EA}
+\definecolor{Azul5}{HTML}{DBE9F4}
+\definecolor{Azul6}{HTML}{BFDCEC}
+\definecolor{Azul7}{HTML}{A6CDE6}
+\newtcolorbox{CaixaTeo}[1]{colback=Azul1!10!white, colframe=Azul1, title={\textbf{Teorema:} #1}, coltitle=black}
+\newtcolorbox{CaixaDef}[1]{colback=Azul2!10!white, colframe=Azul2, title={\textbf{Definição:} #1}, coltitle=black}
+\newtcolorbox{CaixaProp}[1]{colback=Azul3!10!white, colframe=Azul3, title={\textbf{Proposição:} #1}, coltitle=black}
+\newtcolorbox{CaixaLema}[1]{colback=Azul4!10!white, colframe=Azul4, title={\textbf{Lema:} #1}, coltitle=black}
+\newtcolorbox{CaixaCoro}[1]{colback=Azul5!20!white, colframe=Azul5, title={\textbf{Corolário:} #1}, coltitle=black}
+\newtcolorbox{CaixaObs}[1]{colback=Azul6!10!white, colframe=Azul6, title={\textbf{Observação:} #1}, coltitle=black}
+\newtcolorbox{CaixaExem}[1]{colback=Azul7!10!white, colframe=Azul7, title={\textbf{Exemplo:} #1}, coltitle=black}
+
+%----------------------------------------------------------------------------------------
+% ATALHOS DE NOTAÇÃO
+%----------------------------------------------------------------------------------------
+\newcommand{\E}{\mathbb{E}}
+\newcommand{\DKL}[2]{D_{\mathrm{KL}}(#1\,\|\,#2)}
+\newcommand{\bit}{\,\text{bit}}
+\newcommand{\lgg}{\log_2}
+
+%----------------------------------------------------------------------------------------
+\begin{document}
+
+\begin{frame}[plain,noframenumbering]
+    \begin{tikzpicture}[remember picture,overlay]
+        \fill[primaryColor] (current page.north west) rectangle ([xshift=0.9cm]current page.south west);
+        \fill[secondaryColor] ([xshift=0.9cm]current page.north west) rectangle ([xshift=1.05cm]current page.south west);
+    \end{tikzpicture}
+    \hspace*{1.6cm}\begin{minipage}[t][0.88\paperheight][t]{0.80\paperwidth}
+        \raggedright
+        \includegraphics[width=0.17\paperwidth]{img/logo_IME.png}
+        \par\vfill
+        {\color{primaryColor}\huge\bfseries\inserttitle\par}
+        \vspace{0.3cm}
+        {\color{secondaryColor}\Large\insertsubtitle\par}
+        \vspace{0.35cm}
+        {\color{secondaryColor}\rule{3cm}{2.5pt}}
+        \par\vfill
+        {\large\bfseries\insertauthor\par}
+        \vspace{0.15cm}
+        {\color{cinzaTexto}\small\insertinstitute\par}
+        \vspace{0.15cm}
+        {\color{cinzaTexto}\small\insertdate\par}
+    \end{minipage}
+\end{frame}
+
+{\renewcommand{\titleshift}{1.6cm}
+\begin{frame}{Estrutura da apresentação}
+    \begin{tikzpicture}[remember picture,overlay]
+        \fill[primaryColor] (current page.north west) rectangle ([xshift=0.9cm]current page.south west);
+        \fill[secondaryColor] ([xshift=0.9cm]current page.north west) rectangle ([xshift=1.05cm]current page.south west);
+    \end{tikzpicture}
+    \addtobeamertemplate{section in toc}{\vskip 0.17cm}{}
+    \hspace*{1.705cm}\begin{minipage}{\dimexpr\textwidth-1.705cm\relax}
+        \tableofcontents
+    \end{minipage}
+\end{frame}}
+
+\input{sections/s00_motivacao}
+\input{sections/s01_compressao}
+\input{sections/s02_kelly}
+\input{sections/s03_dicionario}
+\input{sections/s04_mercados}
+\input{sections/s05_q2_fracionario}
+\input{sections/s06_q3_aprender}
+\input{sections/s07_q4_dados}
+% divisória final: mesmo desenho das divisórias de seção, com o texto de encerramento
+\begin{frame}[plain,noframenumbering]
+    \begin{tikzpicture}[remember picture,overlay]
+        \fill[primaryColor] (current page.north west) rectangle (current page.south east);
+    \end{tikzpicture}
+    \vfill
+    \hspace*{0.6cm}{\color{white}\Huge\bfseries Obrigado! Perguntas?}\par
+    \vspace{0.3cm}
+    \hspace*{0.6cm}{\color{secondaryColor!60!white}\rule{3cm}{2.5pt}}
+    \vfill
+\end{frame}
+
+\end{document}

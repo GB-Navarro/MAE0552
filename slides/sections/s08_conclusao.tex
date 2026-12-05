@@ -1,0 +1,39 @@
+\section[Conclusão]{Conclusão}
+
+{\renewcommand{\titleshift}{1.6cm}
+\begin{frame}{O que vimos}
+    \begin{tikzpicture}[remember picture,overlay]
+        \fill[primaryColor] (current page.north west) rectangle ([xshift=0.9cm]current page.south west);
+        \fill[secondaryColor] ([xshift=0.9cm]current page.north west) rectangle ([xshift=1.05cm]current page.south west);
+    \end{tikzpicture}
+    \small
+    \hspace*{1.6cm}\begin{minipage}{\dimexpr\textwidth-1.6cm\relax}
+    \begin{description}[Q1\ ]\setlength{\itemindent}{0pt}\setlength{\leftmargin}{1.1cm}\setlength{\labelwidth}{1.1cm}
+        \item[Q1] Comprimir e apostar maximizam $\sum_i p_i\lgg a_i$; o crescimento perdido por usar o modelo $a$ é $\DKL{p}{a}$, igual aos bits desperdiçados. Verificado em cada contrato real a $<10^{-12}$.
+        \item[Q2] Kelly fracionário é encolher o modelo: $G(\lambda)=\DKL{p}{m}-\DKL{p}{q_\lambda}$ (exata). A parábola $\lambda(2-\lambda)$ vale só para vantagem pequena.
+        \item[Q3] Aprender um parâmetro custa ${\approx}\tfrac12\lgg n-0{,}4$ bit, e a perda de capital do apostador adaptativo é exatamente o excesso de código.
+        \item[Q4] Em mercados reais a identidade vale contrato a contrato; o ganho da recalibração é pequeno e incerto, porque o mercado já é quase calibrado.
+    \end{description}
+    \end{minipage}
+\end{frame}}
+
+{\ComBarra
+\begin{frame}{Limitações}
+    \small
+    \hspace*{1.6cm}\begin{minipage}{\dimexpr\textwidth-1.6cm\relax}
+    \begin{itemize}
+        \item Kelly $=$ compressão sob odds fixas, alocação total e reinvestimento; mercados reais têm spread, custos, liquidez limitada e apostas simultâneas.
+        \item A parábola $\lambda(2-\lambda)$ é aproximação local, e o custo $\tfrac12\lgg n$ de aprender foi verificado só para uma fonte i.i.d. de Bernoulli.
+        \item Dados reais: análise retrospectiva (volume final, fechamento efetivo), fonte secundária, poucos contratos fora dos extremos (121 no teste), forte dependência dentro de eventos, taxa de Yes não estacionária.
+        \item Preço de mercado não é probabilidade verdadeira.
+    \end{itemize}
+    \end{minipage}
+\end{frame}}
+
+{\ComBarra
+\begin{frame}[allowframebreaks]{Referências}
+    \renewcommand*{\bibfont}{\scriptsize}
+    \setlength{\bibitemsep}{0pt}
+    \nocite{*}
+    \printbibliography[heading=none]
+\end{frame}}
